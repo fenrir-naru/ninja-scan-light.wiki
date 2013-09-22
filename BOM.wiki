@@ -9,16 +9,16 @@ The following electronics components are required to build your own board.
 || C5 || 22p || 1005 || 1 ||
 || C6, C8, C9, C10, C12, C13, C14, C15, C17, C19, C20 || 0.1u || 1005 || 11 ||
 || C7 || 2200p || 1005 || 1 ||
-|| CON1 || JST ZH-2B || || 1 ||
-|| CON2 || ZX62-AB-5PA || || 1 ||
-|| CON3 || JST SH-SM12B || || 1 ||
-|| IC1 || LTC3550EDHC || DFN16BP || 1 ||
-|| IC2 || MPU-6000 || QFN24 || 1 ||
-|| IC3 || C8051F381-GQ || LQFP32 || 1 ||
-|| IC4 || MAG3110FCR || DFN10 || 1 ||
-|| J1 || JUMPER1608 || 1608 || 1 ||
-|| L1 || 2.2u || 3225 || 1 ||
-|| L2 || LQG15HS27NJ02 || 1005 || 1 ||
+|| CON1 || [http://www.digikey.jp/product-detail/ja/B2B-ZR%28LF%29%28SN%29/455-1657-ND/926564 JST B2B-ZR] || || 1 ||
+|| CON2 || [http://www.digikey.jp/product-detail/ja/ZX62-B-5PA%2811%29/H11634CT-ND/1993369 HRS ZX62-B-5PA(11)] || || 1 ||
+|| CON3 || [http://www.digikey.jp/product-detail/ja/SM12B-SRSS-TB%28LF%29%28SN%29/455-1812-1-ND/926883 JST SM12B-SRSS-TB] || || 1 ||
+|| IC1 || [http://www.linear.com/product/LTC3550 LTC3550EDHC] || DFN16BP || 1 ||
+|| IC2 || [http://www.digikey.jp/product-detail/ja/MPU-6000/1428-1005-1-ND/4038006 MPU-6000] || QFN24 || 1 ||
+|| IC3 || [http://www.digikey.jp/product-detail/ja/C8051F381-GQ/336-2023-ND/2601837 C8051F381-GQ] || LQFP32 || 1 ||
+|| IC4 || [http://www.digikey.jp/product-detail/ja/MAG3110FCR1/MAG3110FCR1CT-ND/3524267 MAG3110FCR] || DFN10 || 1 ||
+|| J1 || 0 ohm || 1608 || 1 ||
+|| L1 || [http://www.digikey.jp/product-detail/ja/LQH32CN2R2M53L/490-4056-1-ND/1016316 LQH32CN] 2.2u || 3225 || 1 ||
+|| L2 || [http://www.digikey.jp/product-detail/ja/LQG15HS27NJ02D/490-2628-1-ND/662908 LQG15HS27NJ02] 27n || 1005 || 1 ||
 || LED1, LED2, LED3, LED4 ||  || 1608 || 4 ||
 || R1, R2 || 1K || 1005 || 2 ||
 || R3, R4 || 2K || 1005 || 2 ||
@@ -28,7 +28,7 @@ The following electronics components are required to build your own board.
 || R8 || 10 || 1005 || 1 ||
 || R9, R10, R11 || 10K || 1005 || 3 ||
 || R12, R13 || 470 || 1005 || 2 ||
-|| U1 || DM3AT-SF-PEJM5 || || 1 ||
-|| U2 || H.FL || || 1 ||
-|| U3 || NEO-6T || || 1 ||
-|| U4 || MS5611-01BA01 || LGA8 || 1 ||
+|| U1 || [http://www.digikey.jp/product-detail/ja/DM3AT-SF-PEJM5/HR1964CT-ND/2533566 DM3AT-SF-PEJM5] || || 1 ||
+|| U2 || [http://www.digikey.jp/product-detail/ja/H.FL-R-SMT%2801%29/H9147-ND/211564 HRS H.FL] || || 1 ||
+|| U3 || [http://www.u-blox.com/en/gps-modules/u-blox-6-timing-module/neo-6t.html u-blox NEO-6T] || || 1 ||
+|| U4 || [http://www.meas-spec.com/product/t_product.aspx?id=8503 MS5611] || LGA8 || 1 ||
