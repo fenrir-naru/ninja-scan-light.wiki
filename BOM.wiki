@@ -1,2 +1,3 @@
 #summary Bill of materials (BOM) of the board.
-= The following electronics components are required to build your own board. =
+
+The following electronics components are required to build your own board.
