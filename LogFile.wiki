@@ -9,6 +9,14 @@ The _A_ page's format is defined as:
 || 0 || 'A', header of _A_ page || 0x41 || 'A' ||
 || 1 || Least significant byte of internal count, unsigned || 0xC8 || 200 ||
 || [2-5] || GPS time of week, milliseconds, unsigned, little endian || 0xD0 0x1B 0x00 0x00 || 7120 ||
+|| [6-8] || MPU-6000 accelerometer X-axis converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
+|| [9-11] || MPU-6000 accelerometer Y-axis converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
+|| [12-14] || MPU-6000 accelerometer Z-axis converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
+|| [15-17] || MPU-6000 gyro X-axis converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
+|| [18-20] || MPU-6000 gyro Y-axis converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
+|| [21-23] || MPU-6000 gyro Z-axis converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
+|| [24-29] || (Unused) || 0x00 0x00 0x00 || 0 ||
+|| [30-31] || MPU-6000 temperature converted value, unsigned, little endian || 0x05 0x01 || 261 ||
 
 == _G_ page ==
 The _G_ page's format is defined as:
