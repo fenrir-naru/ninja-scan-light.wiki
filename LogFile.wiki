@@ -27,6 +27,22 @@ The _G_ page's format is defined as:
 || 0 || 'G', header of _G_ page || 0x47 || 'G' ||
 || [1-31] || GPS receiver message following [http://www.u-blox.com/images/downloads/Product_Docs/u-blox6_ReceiverDescriptionProtocolSpec_%28GPS.G6-SW-10018%29.pdf u-blox 6 UBX protocol(PDF)]. ||  ||  ||
 
+The following UBX messages are recorded.
+
+|| *Mnemonic* || *Class* || *ID* || *Frequency* (Samples per second) || 
+|| NAV-POSLLH || 0x01 || 0x02 || 5 ||
+|| NAV-STATUS || 0x01 || 0x03 || 1 ||
+|| NAV-DOP || 0x01 || 0x04 || 1 ||
+|| NAV-SOL || 0x01 || 0x06 || 5 ||
+|| NAV-VELNED || 0x01 || 0x12 || 5 ||
+|| NAV-TIMEGPS || 0x01 || 0x20 || 0.25 ||
+|| NAV-TIMEUTC || 0x01 || 0x21 || 0.25 ||
+|| NAV-SVINFO || 0x01 || 0x30 || 0.5 ||
+|| RXM-RAW || 0x02 || 0x10 || 5 ||
+|| RXM-SFRB || 0x02 || 0x11 || 0.5 ||
+|| RXM-EPH || 0x02 || 0x31 || =~ 0.01 ||
+|| AID-HUI || 0x0B || 0x02 || =~ 0.01 ||
+
 Note: this _G_ page format is compatible with ones of _!SuperSylphide_ and _!TinyFeather_.
 
 == _M_ page ==
