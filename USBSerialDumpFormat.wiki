@@ -2,7 +2,7 @@
 
 This page describes format of data stream via USB virtual serial port of _!NinjaScan-Light_.
 
-_!NinjaScan-Light_ provides USB connectability with a PC, and one of its functions is to dump data to a PC via virtual serial port. The dumped data is the same as that will be recorded into a micro SD card when you use _!NinjaScan-Light_ without a PC. 
+_!NinjaScan-Light_ provides USB connectability with a PC, and one of its functions is to dump data to a PC via virtual serial port. The dumped data is the almost same as that will be recorded into a micro SD card when you use _!NinjaScan-Light_ without a PC. 
 
 This function enables you to use _!NinjaScan-Light_ as an external sensor of a PC. Moreover, the data is approximately simultaneously obtained from sensors and dumped to a PC. Thus, you can make an interactive application easily by using this function.
 
