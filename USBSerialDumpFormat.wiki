@@ -1,0 +1,3 @@
+#summary Data stream via USB virtual serial port
+
+This page describes format of data stream via USB virtual serial port of _!NinjaScan-Light!.
