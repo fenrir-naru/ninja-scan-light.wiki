@@ -9,22 +9,40 @@ The _A_ page's format is defined as:
 || 0 || 'A', header of _A_ page || 0x41 || 'A' ||
 || 1 || Least significant byte of internal count, unsigned || 0xC8 || 200 ||
 || [2-5] || GPS time of week, milliseconds, unsigned, little endian || 0xD0 0x1B 0x00 0x00 || 7120 ||
-|| [6-8] || MPU-6000 accelerometer X-axis converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
-|| [9-11] || MPU-6000 accelerometer Y-axis converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
-|| [12-14] || MPU-6000 accelerometer Z-axis converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
-|| [15-17] || MPU-6000 gyro X-axis converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
-|| [18-20] || MPU-6000 gyro Y-axis converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
-|| [21-23] || MPU-6000 gyro Z-axis converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
+|| [6-8] || MPU-6000 X-axis accelerometer converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
+|| [9-11] || MPU-6000 Y-axis accelerometer converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
+|| [12-14] || MPU-6000 Z-axis accelerometer converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
+|| [15-17] || MPU-6000 X-axis gyro converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
+|| [18-20] || MPU-6000 Y-axis gyro converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
+|| [21-23] || MPU-6000 Z-axis gyro converted value, unsigned, big endian || 0x00 0x12 0x34 || 4660 ||
 || [24-29] || (Unused) || 0x00 0x00 0x00 || 0 ||
 || [30-31] || MPU-6000 temperature converted value, unsigned, little endian || 0x05 0x01 || 261 ||
+
+Note: this _A_ page format is compatible with ones of _!SuperSylphide_ and _!TinyFeather_.
 
 == _G_ page ==
 The _G_ page's format is defined as:
 
+|| *Byte offset* || *Description* || *Example* || *Converted value* ||
+|| 0 || 'G', header of _G_ page || 0x47 || 'G' ||
+|| [1-31] || GPS receiver message following [http://www.u-blox.com/images/downloads/Product_Docs/u-blox6_ReceiverDescriptionProtocolSpec_%28GPS.G6-SW-10018%29.pdf u-blox 6 UBX protocol(PDF)]. ||  ||  ||
+
+Note: this _G_ page format is compatible with ones of _!SuperSylphide_ and _!TinyFeather_.
 
 == _M_ page ==
 The _M_ page's format is defined as:
 
+|| *Byte offset* || *Description* || *Example* || *Converted value* ||
+|| 0 || 'M', header of _M_ page || 0x4D || 'M' ||
+|| 1 || (Reserved) || 0x80 ||  ||
+|| 2 || (Reserved) || 0x00 ||  ||
+|| 3 || Least significant byte of internal count, unsigned || 0xC8 || 200 ||
+|| [4-7] || GPS time of week, milliseconds, unsigned, little endian || 0xD0 0x1B 0x00 0x00 || 7120 ||
+|| [(8+6_N_)–(9+6_N_)] || MAG3110 X-axis magnetic sensor converted value (0&le;_N_&le;3), unsigned, little endian || 0xD0 0x1B 0x00 0x00 || 7120 ||
+|| [(10+6_N_)–(11+6_N_)] || MAG3110 Y-axis magnetic sensor converted value (0&le;_N_&le;3), milliseconds, unsigned, little endian || 0xD0 0x1B 0x00 0x00 || 7120 ||
+|| [(12+6_N_)–(13+6_N_)] || MAG3110 Z-axis magnetic sensor converted value (0&le;_N_&le;3), milliseconds, unsigned, little endian || 0xD0 0x1B 0x00 0x00 || 7120 ||
+
+Note: this _M_ page format is *_not_* compatible with ones of _!SuperSylphide_ and _!TinyFeather_.
 
 == _P_ page ==
 The _P_ page's format is defined as:
