@@ -11,5 +11,5 @@ The dumped data almost follows the format of the data recorded into a micro SD c
 || *Byte offset* || *Content* || *Description* ||
 || [0-1] || 0xF7, 0xE0 || Header ||
 || [2-3] || (Count up sequence number) ||  Unsigned, little endian ||
-|| [4-35] || A _page_ || see [LogFile the log file format] ||
+|| [4-35] || _Page_ || see [LogFile the log file format] ||
 || [36-37] || CRC-16 calculated with byte offset [2-35] data || Footer ||
