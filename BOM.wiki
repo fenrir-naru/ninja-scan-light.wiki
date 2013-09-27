@@ -20,7 +20,7 @@ The following electronics components are required to build your own board.
 || L1 || [http://www.digikey.jp/product-detail/ja/LQH32CN2R2M53L/490-4056-1-ND/1016316 LQH32CN] 2.2u || 3225 || 1 ||
 || L2 || [http://www.digikey.jp/product-detail/ja/LQG15HS27NJ02D/490-2628-1-ND/662908 LQG15HS27NJ02] 27n || 1005 || 1 ||
 || LED1, LED2, LED3, LED4 ||  || 1608 || 4 ||
-|| R1, R2 || 1K || 1005 || 2 ||
+|| R1, R2, R14 || 1K || 1005 || 3 ||
 || R3, R4 || 2K || 1005 || 2 ||
 || R5 || 1.24K || 1005 || 1 ||
 || R6 || 604K || 1005 || 1 ||
