@@ -23,7 +23,7 @@ The following electronics components are required to build your own board (Rev.B
 || R1, R2, R14 || 1K || 1005 || 3 ||
 || R3, R4 || 2K || 1005 || 2 ||
 || R5 || 1.24K || 1005 || 1 ||
-|| R6 || 604K || 1005 || 1 ||
+|| R6 || 680K || 1005 || 1 ||
 || R7 || 150K || 1005 || 1 ||
 || R8 || 10 || 1005 || 1 ||
 || R9, R10, R11, R15 || 10K || 1005 || 4 ||
