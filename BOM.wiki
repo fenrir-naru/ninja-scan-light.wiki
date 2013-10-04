@@ -1,4 +1,4 @@
-#summary Bill of materials (BOM) of the board (Rev.B, r58).
+#summary Bill of materials (BOM) of the board (Rev.B, R58).
 
 The following electronics components are required to build your own board.
 
