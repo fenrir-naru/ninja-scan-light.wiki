@@ -1,6 +1,6 @@
 #summary Bill of materials (BOM) of the board.
 
-The following electronics components are required to build your own board (Rev.B, R65).
+The following electronics components are required to build your own board (Rev.B, R67).
 
 || *Part* || *Value* || *Package* || *Multiple* ||
 || C1 || 100u || 3216 || 1 ||
