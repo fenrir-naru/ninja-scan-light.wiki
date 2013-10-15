@@ -53,7 +53,7 @@ The _M_ page's format is defined as:
 || 1 || (Reserved) || 0x80 ||  ||
 || 2 || (Reserved) || 0x00 ||  ||
 || 3 || Least significant byte of internal count, unsigned || 0xC8 || 200 ||
-|| [4-7] || GPS time of week, milliseconds, unsigned, little endian || 0xD0 0x1B 0x00 0x00 || 7120 ||
+|| [4-7] || GPS time of week, milliseconds when the following _N_ equals to 3, unsigned, little endian || 0xD0 0x1B 0x00 0x00 || 7120 ||
 || [(8+6 _N_)–(9+6 _N_)] || MAG3110 X-axis magnetic sensor converted value (0 ≤ _N_ ≤ 3), unsigned, little endian || 0x12 0x34 || 13330 ||
 || [(10+6 _N_)–(11+6 _N_)] || MAG3110 Y-axis magnetic sensor converted value (0 ≤ _N_ ≤ 3), unsigned, little endian || 0x12 0x34 || 13330 ||
 || [(12+6 _N_)–(13+6 _N_)] || MAG3110 Z-axis magnetic sensor converted value (0 ≤ _N_ ≤ 3), unsigned, little endian || 0x12 0x34 || 13330 ||
@@ -68,9 +68,9 @@ The _P_ page's format is defined as:
 || 1 || (Reserved) || 0x00 ||  ||
 || 2 || (Reserved) || 0x00 ||  ||
 || 3 || Least significant byte of internal count, unsigned || 0xC8 || 200 ||
-|| [4-7] || GPS time of week, milliseconds, unsigned, little endian || 0xD0 0x1B 0x00 0x00 || 7120 ||
-|| [(8+3 _N_)–(10+3 _N_)] || MS5611 pressure sensor converted value (0 ≤ _N_ ≤ 1), unsigned, big endian || 0x12 0x34 0x56 || 1193046 ||
-|| [(11+3 _N_)–(13+3 _N_)] || MS5611 temperature sensor converted value (0 ≤ _N_ ≤ 1), unsigned, big endian || 0x12 0x34 0x56 || 1193046 ||
+|| [4-7] || GPS time of week when the following _N_ equals to 1, milliseconds, unsigned, little endian || 0xD0 0x1B 0x00 0x00 || 7120 ||
+|| [(8+6 _N_)–(10+6 _N_)] || MS5611 pressure sensor converted value (0 ≤ _N_ ≤ 1), unsigned, big endian || 0x12 0x34 0x56 || 1193046 ||
+|| [(11+6 _N_)–(13+6 _N_)] || MS5611 temperature sensor converted value (0 ≤ _N_ ≤ 1), unsigned, big endian || 0x12 0x34 0x56 || 1193046 ||
 || [(20+2 ( _K_ -1))–(21+2 ( _K_ -1))] || MS5611 coefficient value (1 ≤ _K_ ≤ 6), unsigned, big endian || 0x12 0x34 || 4660 ||
 
 Note: this _P_ page format is *_NOT_* compatible with ones of _!SuperSylphide_ and _!TinyFeather_.
