@@ -3,12 +3,12 @@
 The following electronics components are required to build your own board (Rev.B, R90).
 
 || *Part* || *Value* || *Package* || *Multiple* ||
-|| C1 || 100u || 3216 || 1 ||
-|| C2, C3, C16, C18 || 1u || 1005 || 4 ||
-|| C4, C11, C21, C22 || 4.7u || 1608 || 2 ||
-|| C5 || 22p || 1005 || 1 ||
-|| C6, C8, C9, C10, C12, C13, C14, C15, C17, C19, C20 || 0.1u || 1005 || 11 ||
-|| C7 || 2200p || 1005 || 1 ||
+|| C1 || 100u / 6V3 || 3216 || 1 ||
+|| C2, C3, C16, C18 || 1u / 16V || 1005 || 4 ||
+|| C4, C11, C21, C22 || 4.7u / 16V || 1608 || 2 ||
+|| C5 || 22p / 16V || 1005 || 1 ||
+|| C6, C8, C9, C10, C12, C13, C14, C15, C17, C19, C20 || 0.1u / 16V || 1005 || 11 ||
+|| C7 || 2200p / 16V || 1005 || 1 ||
 || CON1 || [http://www.digikey.jp/product-detail/ja/B2B-ZR%28LF%29%28SN%29/455-1657-ND/926564 JST B2B-ZR] || || 1 ||
 || CON2 || [http://www.digikey.jp/product-detail/ja/ZX62-B-5PA%2811%29/H11634CT-ND/1993369 HRS ZX62-B-5PA(11)] || || 1 ||
 || CON3 || [http://www.digikey.jp/product-detail/ja/SM12B-SRSS-TB%28LF%29%28SN%29/455-1812-1-ND/926883 JST SM12B-SRSS-TB] || || 1 ||
