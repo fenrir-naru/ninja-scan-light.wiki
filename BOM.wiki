@@ -1,6 +1,6 @@
 #summary Bill of materials (BOM) of the board.
 
-The following electronics components are required to build your own board (Rev.B, R67).
+The following electronics components are required to build your own board (Rev.B, R90).
 
 || *Part* || *Value* || *Package* || *Multiple* ||
 || C1 || 100u || 3216 || 1 ||
@@ -26,8 +26,9 @@ The following electronics components are required to build your own board (Rev.B
 || R6 || 680K || 1005 || 1 ||
 || R7 || 150K || 1005 || 1 ||
 || R8 || 10 || 1005 || 1 ||
-|| R9, R10, R11, R15 || 10K || 1005 || 4 ||
+|| R9, R10, R11, R15, R16 || 10K || 1005 || 5 ||
 || R12, R13 || 470 || 1005 || 2 ||
+|| SW1 || [http://www.digikey.com/product-detail/en/B3U-1000P/SW1020CT-ND/1534357 B3U-1000P] ||  || 1 ||
 || U1 || [http://www.digikey.jp/product-detail/ja/DM3AT-SF-PEJM5/HR1964CT-ND/2533566 DM3AT-SF-PEJM5] || || 1 ||
 || U2 or U5 || HRS [http://www.digikey.jp/product-detail/ja/H.FL-R-SMT%2801%29/H9147-ND/211564 H.FL] or [http://www.digikey.jp/product-detail/ja/U.FL-R-SMT-1%2810%29/H11891CT-ND/2504612 U.FL] || || 1 ||
 || U3 || [http://www.u-blox.com/en/gps-modules/u-blox-6-timing-module/neo-6t.html u-blox NEO-6T] || || 1 ||
