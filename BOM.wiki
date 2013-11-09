@@ -4,6 +4,8 @@ The following electronics components are required to build your own board (Rev.B
 
 <a href="http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanLight-layout_BOM.png"><img src="http://ninja-scan-light.googlecode.com/svn/trunk/board/NinjaScanLight-layout_BOM.png" width="600px" /></a>
 
+  * IC1 must be soldered before IC3, because IC1 has its bottom pad, which will be connected to the board with a via hidden by IC3.
+
 || *Part* || *Value* || *Package* || *Multiple* ||
 || C1 || 100u / 6V3 || 3216 || 1 ||
 || C2, C3, C16, C18 || 1u / 16V || 1005 || 4 ||
