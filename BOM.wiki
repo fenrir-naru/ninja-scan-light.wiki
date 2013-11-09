@@ -33,6 +33,9 @@ The following electronics components are required to build your own board (Rev.B
 || R12, R13 || 470 || 1005 || 2 ||
 || SW1 || [http://www.digikey.com/product-detail/en/B3U-1000P/SW1020CT-ND/1534357 B3U-1000P] ||  || 1 ||
 || U1 || [http://www.digikey.jp/product-detail/ja/DM3AT-SF-PEJM5/HR1964CT-ND/2533566 DM3AT-SF-PEJM5] || || 1 ||
-|| U2 or U5 || HRS [http://www.digikey.jp/product-detail/ja/H.FL-R-SMT%2801%29/H9147-ND/211564 H.FL] or [http://www.digikey.jp/product-detail/ja/U.FL-R-SMT-1%2810%29/H11891CT-ND/2504612 U.FL] || || 1 ||
-|| U3 || [http://www.u-blox.com/en/gps-modules/u-blox-6-timing-module/neo-6t.html u-blox NEO-6T] || || 1 ||
+|| U2 or U5 _(Note A, see below)_ || HRS [http://www.digikey.jp/product-detail/ja/H.FL-R-SMT%2801%29/H9147-ND/211564 H.FL] or [http://www.digikey.jp/product-detail/ja/U.FL-R-SMT-1%2810%29/H11891CT-ND/2504612 U.FL] || || 1 ||
+|| U3 _(Note B, see below)_ || u-blox [http://www.aliexpress.com/wholesale?SearchText=NEO-6M+-control+-development+-tutorial+-antenna NEO-6M] or [http://www.u-blox.com/en/gps-modules/u-blox-6-timing-module/neo-6t.html NEO-6T] || || 1 ||
 || U4 || [http://www.meas-spec.com/product/t_product.aspx?id=8503 MS5611] || LGA8 || 1 ||
+
+  * _Note A_: U2 or U5 is alternative.
+  * _Note B_: If you want to obtain GPS raw data presented by carrier phase and pseudo range, use NEO-6T.
