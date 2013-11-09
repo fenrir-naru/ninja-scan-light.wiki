@@ -39,4 +39,4 @@ The following electronics components are required to build your own board (Rev.B
 
   * _Note A_: U2 or U5 is alternative.
   * _Note B_: If you want to obtain GPS raw data presented by carrier phase and pseudo range, use NEO-6T.
-  * _Note C_: If possible, MS5611-01BA01, a previous version of MS5611-01BA03 and currently deprecated for new design, is recommended, because MS5611-01BA01 is easier to solder.
+  * _Note C_: If possible, [http://www.aliexpress.com/wholesale?SearchText=MS5611-01BA01 MS5611-01BA01], a previous version of MS5611-01BA03 and currently deprecated for new design, is recommended, because MS5611-01BA01 is easier to solder.
