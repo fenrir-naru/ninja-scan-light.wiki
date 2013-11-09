@@ -35,7 +35,8 @@ The following electronics components are required to build your own board (Rev.B
 || U1 || [http://www.digikey.jp/product-detail/ja/DM3AT-SF-PEJM5/HR1964CT-ND/2533566 DM3AT-SF-PEJM5] || || 1 ||
 || U2 or U5 _(Note A, see below)_ || HRS [http://www.digikey.jp/product-detail/ja/H.FL-R-SMT%2801%29/H9147-ND/211564 H.FL] or [http://www.digikey.jp/product-detail/ja/U.FL-R-SMT-1%2810%29/H11891CT-ND/2504612 U.FL] || || 1 ||
 || U3 _(Note B, see below)_ || u-blox [http://www.aliexpress.com/wholesale?SearchText=NEO-6M+-control+-development+-tutorial+-antenna NEO-6M] or [http://www.u-blox.com/en/gps-modules/u-blox-6-timing-module/neo-6t.html NEO-6T] || || 1 ||
-|| U4 || [http://www.meas-spec.com/product/t_product.aspx?id=8503 MS5611] || LGA8 || 1 ||
+|| U4 _(Note C, see below)_ || [http://www.meas-spec.com/product/t_product.aspx?id=8503 MS5611-01BA03] || LGA8 || 1 ||
 
   * _Note A_: U2 or U5 is alternative.
   * _Note B_: If you want to obtain GPS raw data presented by carrier phase and pseudo range, use NEO-6T.
+  * _Note C_: If possible, MS5611-01BA01, a previous version of MS5611-01BA03 and currently deprecated for new design, is recommended, because MS5611-01BA01 is easier to solder.
