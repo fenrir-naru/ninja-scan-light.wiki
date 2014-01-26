@@ -71,6 +71,6 @@ The _P_ page's format is defined as:
 || [4-7] || GPS time of week when the following _N_ equals to 1, milliseconds, unsigned, little endian || 0xD0 0x1B 0x00 0x00 || 7120 ||
 || [(8+6 _N_)–(10+6 _N_)] || MS5611 pressure sensor converted value (0 ≤ _N_ ≤ 1), unsigned, big endian || 0x12 0x34 0x56 || 1193046 ||
 || [(11+6 _N_)–(13+6 _N_)] || MS5611 temperature sensor converted value (0 ≤ _N_ ≤ 1), unsigned, big endian || 0x12 0x34 0x56 || 1193046 ||
-|| [(20+2 ( _K_ -1))–(21+2 ( _K_ -1))] || MS5611 coefficient value (1 ≤ _K_ ≤ 6), unsigned, big endian || 0x12 0x34 || 4660 ||
+|| [(20+2 ( _K_ -1))–(21+2 ( _K_ -1))] || MS5611 coefficient value (1 ≤ _K_ ≤ 6), unsigned, big endian, see [http://www.meas-spec.com/product/t_product.aspx?id=8503# datasheet] || 0x12 0x34 || 4660 ||
 
 Note: this _P_ page format is *_NOT_* compatible with ones of _!SuperSylphide_ and _!TinyFeather_.
