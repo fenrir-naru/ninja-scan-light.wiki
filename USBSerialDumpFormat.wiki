@@ -14,4 +14,10 @@ The dumped data almost follows the format of the data recorded into a micro SD c
 || [4-35] || _Page_ || see [LogFile the log file format] ||
 || [36-37] || CRC-16 calculated with byte offset [2-35] data || Footer ||
 
-Note: The format is subset of [http://fenrir.naruoka.org/archives/000853.html Sylphide Protocol].
+Note: This format is subset of [http://fenrir.naruoka.org/archives/000853.html Sylphide Protocol].
+
+Note2: This format can be parsed with the optional tool _log_CSV_. For example,
+{{{
+log_CSV.exe COMn --direct_sylphide=on --page=A
+}}}
+will parse data transmitted via COMn from _!NinjaScan-Light_, and display A page information CSV to console.
