@@ -44,7 +44,7 @@ Rev.B基板(最新)のアートワーク
 ハード上で動くソフトをビルドするには[http://sdcc.sourceforge.net/ sdcc] (テストはsdccの[http://sourceforge.net/projects/sdcc/files/sdcc/3.3.0/ ver 3.3.0 #8604]を使っています)をインストールして、ダウンロードした[http://code.google.com/p/ninja-scan-light/source/browse/#svn%2Ftrunk%2Ffirmware コード]の"firmware"ディレクトリで"make"してください。`NinjaScanLight.hex`というファイルが生成されます。これらのコードは[http://elm-chan.org/fsw/ff/00index_e.html ChanさんのFatfs FATファイルシステムのコード]を除いて、[http://opensource.org/licenses/BSD-3-Clause New BSD License]で公開します。参考のためにビルド済みのバイナリは[https://drive.google.com/folderview?id=0ByrAl6X3Khv2OTBac2NUUEg4anM&usp=sharing&tid=0ByrAl6X3Khv2S3h3VGRMTkl1T1U ここ]においておきます。
 
 ==ソフトをハードに焼きこむ方法==
-_ちょっとすごいロガー_ のハードをPCと[http://www.silabs.com/products/mcu/pages/usbdebug.aspx USB debug adapter (UDA)]、またはその互換品を使って接続してください。最低限、以下の表にあげた接続をしてください。その後、[http://www.silabs.com/products/mcu/Pages/8-bit-microcontroller-software.aspx#flash Flash Programming Utilities]を使って書き込んでください。
+_ちょっとすごいロガー_ のハードをPCと[http://www.silabs.com/products/mcu/pages/usbdebug.aspx USB debug adapter (UDA)]、またはその互換品を使って接続してください。最低限、以下の表にあげた接続をしてください。その後、[http://www.silabs.com/products/mcu/Pages/8-bit-microcontroller-software.aspx#flash Flash Programming Utilities]を使って書き込んでください。UDAはUSBハブを介さず、直接PCと接続することをお勧めします。
 
 || *信号名* || *UDA側* || *_ちょっとすごいロガー_ 側* ||
 || C2D || 4番ピン || CON2 5番ピン ||
