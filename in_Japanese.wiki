@@ -18,6 +18,7 @@ _ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log
 <g:plusone size="medium"></g:plusone>
 
 =現在の進捗=
+  * 3/3/2014 [https://upverter.com/fenrir-naru/f4fda479aaf5f178/ninja-scan-light/ upverter]というサービスで回路図やレイアウトを見れるようにしてみました。
   * 2013/11/1 完成しました!
   * 2013/10/25 Silicon Laboratoriesによって、USBのProduct ID (PID)が_ちょっとすごいロガー_ 用に割り当てられました。R106の変更で反映しています。
 
