@@ -18,7 +18,7 @@ _ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log
 <g:plusone size="medium"></g:plusone>
 
 =現在の進捗=
-  * 2014/3/26 ちょっとすごいロガーが [http://ina111.saleshop.jp/items/440739 ina111 web shop]で買えるようになりました。
+  * 2014/3/26 ちょっとすごいロガーが非公式ですが [http://ina111.saleshop.jp/items/440739 ina111 web shop]で買えるようになりました。
   * 2014/3/7 [https://github.com/fenrir-naru/ninja-scan-light github]でも公開をはじめました。githubのmasterブランチのHEADは r135 に対応します。
   * 2014/3/3 [https://upverter.com/fenrir-naru/f4fda479aaf5f178/ninja-scan-light/ upverter]というサービスで回路図やレイアウトを見れるようにしてみました。
   * 2013/11/1 完成しました!
