@@ -8,7 +8,7 @@ _ちょっとすごいロガー_ は
 2) u-blox社製 [http://www.u-blox.com/en/gps-modules/pvt-modules/neo-6-family.html NEO-6シリーズGPS受信機]、
 3) 6自由度(3軸加速度、3軸角速度)の慣性センサのInvensense社製 [http://invensense.com/jp/mems/gyro/mpu6000.html MPU-6000]、
 4) 3軸の地磁気センサのFreescale社製[http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MAG3110 MAG3110]、
-5) 大気圧センサのMeasurement specialties社製[http://www.meas-spec.com/product/t_product.aspx?id=8503 MS5611]、
+5) 大気圧および温度センサのMeasurement specialties社製[http://www.meas-spec.com/product/t_product.aspx?id=8503 MS5611]、
 6) Li-Ion電池の充電機能を備えたLinear Technology社製パワー管理ICの [http://www.linear.com/product/LTC3550 LTC3550]、
 7) MicroSDHC、およびFAT32をサポートするMicroSDソケット、
 によって構成されています。
