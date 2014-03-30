@@ -31,7 +31,7 @@ _ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log
   # _ちょっとすごいロガー_ の電源を切ってください。MicroSD(HC)には`log.dat`というファイルができているはずです。
   # MicroSD(HC)リーダーがない場合も大丈夫です。MicroSD(HC)を_ちょっとすごいロガー_ に挿入したまま _ちょっとすごいロガー_ をUSBケーブル(データ通信も行うもの)でPCと繋いでみてください。_ちょっとすごいロガー_ がディスクとして認識され、MicroSD(HC)の中の`log.dat`が読み込めます。
   # Li-Ionバッテリの充電器をわざわざ用意する必要はありません。Li-Ionバッテリを_ちょっとすごいロガー_ につないだまま、USBケーブルからも_ちょっとすごいロガー_ に給電することでLi-Ionバッテリが充電されます。バッテリが完全に充電されるとLED2が消えます。
-  # _ちょっとすごいロガー_ をPCのセンサユニットとして使うこともできます。MicroSD(HC)を挿入しないで_ちょっとすごいロガー_ をPCとUSBケーブル(データ通信もできるもの)で接続してみてください_ちょっとすごいロガー_ が[http://code.google.com/p/ninja-scan-light/source/browse/trunk/firmware/inf/NinjaScanLight_CDC.inf ドライバファイル]を使うことでシリアルポートとして認識されます。そこには[USBSerialDumpFormat]で定義されたセンサデータがリアルタイムでPCに送られます。
+  # _ちょっとすごいロガー_ をPCのセンサユニットとして使うこともできます。MicroSD(HC)を挿入しないで_ちょっとすごいロガー_ をPCとUSBケーブル(データ通信もできるもの)で接続してみてください_ちょっとすごいロガー_ が[http://ninja-scan-light.googlecode.com/svn/trunk/firmware/inf/NinjaScanLight_CDC.inf ドライバファイル(inf)]を使うことでシリアルポートとして認識されます。そこには[USBSerialDumpFormat]で定義されたセンサデータがリアルタイムでPCに送られます。
 
 =基板=
 ==ハード==
