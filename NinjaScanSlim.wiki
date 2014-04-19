@@ -22,4 +22,4 @@ The other functions are the same. Both firmware are identical.
 
 <a href="http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanSlim-layout.png"><img src="http://ninja-scan-light.googlecode.com/svn/trunk/board/NinjaScanSlim-layout.png" width="300px" /></a>
 
-[http://www.cadsoftusa.com/ EagleCAD] files are available ([http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanSlim.sch schematics] and [http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanSlim.brd layout])
+[http://www.cadsoftusa.com/ EagleCAD] files are available ([http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanSlim.sch schematics] and [http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanSlim.brd layout]).
