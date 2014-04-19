@@ -1,4 +1,4 @@
-#summary _!NinjaScan-Slim_ is a little brother of _!NinjaScan-Light_.
+#summary NinjaScan-Slim is a little brother of NinjaScan-Light.
 
 = Introduction =
  
