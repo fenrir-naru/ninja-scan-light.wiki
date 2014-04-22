@@ -25,5 +25,40 @@ The other functions are the same. Both firmware are identical.
 [http://www.cadsoftusa.com/ EagleCAD] files are available ([http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanSlim.sch schematics] and [http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanSlim.brd layout]).
 
 ==BOM==
-
 <a href="http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanSlim-layout_BOM.png"><img src="http://ninja-scan-light.googlecode.com/svn/trunk/board/NinjaScanSlim-layout_BOM.png" width="300px" /></a>
+
+  * IC1 must be soldered before IC3, because IC1 has its bottom pad, which will be connected to the board with a via hidden by IC3.
+
+|| *Part* || *Value* || *Package* || *Multiple* ||
+|| ANT1 || [http://www.digikey.jp/product-detail/ja/W3011A/553-1671-1-ND/2499002 Pulse W3011A] || || 1 ||
+|| C1, C3, C4, C5, C12 || 4.7u / 16V || 1608 || 5 ||
+|| C2 || 10p / 16V || 1005 || 1 ||
+|| C6, C9, C10, C11, C13, C14, C15, C16, C18, C20, C21 || 0.1u / 16V || 1005 || 11 ||
+|| C7 || 2200p / 16V || 1005 || 1 ||
+|| C8 || (No-pop) || 1005 || 0 ||
+|| CON1 || [http://www.digikey.jp/product-detail/ja/B2B-ZR%28LF%29%28SN%29/455-1657-ND/926564 JST B2B-ZR] || || 1 ||
+|| CON2 || [http://www.digikey.jp/product-detail/ja/ZX62-B-5PA%2811%29/H11634CT-ND/1993369 HRS ZX62-B-5PA(11)] || || 1 ||
+|| IC1 || [http://www.linear.com/product/LTC4080 LTC4080EDD] || DFN10BP || 1 ||
+|| IC2 || (No-pop) || SC89-6 || 0 ||
+|| IC3 || [http://www.digikey.jp/product-detail/ja/MPU-6000/1428-1005-1-ND/4038006 MPU-6000] || QFN24 || 1 ||
+|| IC4 || [http://www.digikey.jp/product-detail/ja/C8051F381-GM/336-2022-ND/2601838 C8051F381-GM] || QFN32 || 1 ||
+|| IC5 || [http://www.digikey.jp/product-detail/ja/MAG3110FCR1/MAG3110FCR1CT-ND/3524267 MAG3110FCR] || DFN10 || 1 ||
+|| L1 || [http://www.digikey.jp/product-detail/ja/FLF3215T-100M/445-4847-1-ND/2093461 FLF3215T-100M] 10u || 3225 || 1 ||
+|| L2 || (No-pop) || 1005 || 0 ||
+|| LED1 || Red || 1608 || 1 ||
+|| LED2 || Orange || 1608 || 1 ||
+|| LED3 || Green || 1608 || 1 ||
+|| LED4 || Blue || 1608 || 1 ||
+|| R1, R2, R13 || 1K || 1005 || 3 ||
+|| R3 || 470K || 1005 || 1 ||
+|| R4, R9, R10 || 2K || 1005 || 3 ||
+|| R5 || 150K || 1005 || 1 ||
+|| R6 || 10K || 1005 || 1 ||
+|| R7, R8 || (No-pop) || 1005 || 0 ||
+|| R11, R12 || 470 || 1005 || 2 ||
+|| U1 || [http://www.digikey.jp/product-detail/ja/ST1W008S4BR1500/670-2345-1-ND/2044305 ST1W008S4BR1500] || || 1 ||
+|| U2 || u-blox [http://www.aliexpress.com/w/wholesale-max%25252d7q.html?SearchText=max-7q&CatId=0&shipCountry=jp&SortType=price_asc&filterCat=4099,515,523&groupsort=1 MAX-7Q] || || 1 ||
+|| U3 || (No-pop) || || 0 ||
+|| U4 _(Note A, see below)_ || [http://www.meas-spec.com/product/t_product.aspx?id=8503 MS5611-01BA03] || LGA8 || 1 ||
+
+  * _Note A_: If possible, [http://www.aliexpress.com/wholesale?SearchText=MS5611-01BA01 MS5611-01BA01], a previous version of MS5611-01BA03 and currently deprecated for new design, is recommended, because MS5611-01BA01 is easier to solder.
