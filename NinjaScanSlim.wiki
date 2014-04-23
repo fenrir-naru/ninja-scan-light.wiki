@@ -27,7 +27,7 @@ The other functions are the same. Both firmware are identical.
 ==BOM==
 <a href="http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanSlim-layout_BOM.png"><img src="http://ninja-scan-light.googlecode.com/svn/trunk/board/NinjaScanSlim-layout_BOM.png" width="300px" /></a>
 
-  * IC1 must be soldered before IC3, because IC1 has its bottom pad, which will be connected to the board with a via hidden by IC3.
+  * IC1 must be soldered before IC4, because IC1 has its bottom pad, which will be connected to the board with a via hidden by IC4.
 
 || *Part* || *Value* || *Package* || *Multiple* ||
 || ANT1 || [http://www.digikey.jp/product-detail/ja/W3011A/553-1671-1-ND/2499002 Pulse W3011A] || || 1 ||
