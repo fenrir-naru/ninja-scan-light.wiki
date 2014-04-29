@@ -18,6 +18,7 @@ _ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log
 <g:plusone size="medium"></g:plusone>
 
 =現在の進捗=
+  * 2014/4/29 [https://drive.google.com/?usp=folder&authuser=0#folders/0ByrAl6X3Khv2MldDeXVFdTZaTGs Raspberry Pi用ツール]を追加しました。
   * 2014/4/19 ちょっとすごいロガーの弟分である、[NinjaScanSlim もうちょっとすごいロガー]を公開しました。
   * 2014/4/3 ちょっとすごいロガーを無線と組み合わせて使えるようにしました。下の大まかな使い方の8番目を見てみてください。
   * 2014/3/26 ちょっとすごいロガーが非公式ですが [http://www.ina111.org/ninjascan-lite @ina111]から買えるようになりました。
@@ -64,7 +65,7 @@ _ちょっとすごいロガー_ のハードをPCと[http://www.silabs.com/prod
 _ちょっとすごいロガー_ によって記録された`log.dat`を解析するためのおまけツールを2つほどつけておきます。1つは_log_CSV_ で、可読性のあるCSVテキストフォーマットにログデータを変換するものです。もう一つは_log2ubx_ でGPS受信機からのデータに関連する部分のみを読み出し、UBXバイナリフォーマットに変換します。
 [http://code.google.com/p/ninja-scan-light/source/browse/#svn%2Ftrunk%2Ftool ツールのソースコード]は[http://opensource.org/licenses/BSD-3-Clause New BSD License]で公開します。
 
-Windows用バイナリは[https://drive.google.com/folderview?id=0ByrAl6X3Khv2R09zbWNPMm1QdFU&usp=sharing&tid=0ByrAl6X3Khv2S3h3VGRMTkl1T1U こちら]に置いておきます。使い方は以下の例参照。
+Windows用バイナリは[https://drive.google.com/folderview?id=0ByrAl6X3Khv2RTlCVmxrUF9Ja2s&usp=sharing&tid=0ByrAl6X3Khv2S3h3VGRMTkl1T1U こちら]に置いておきます。使い方は以下の例参照。
 
 {{{
 # Aページ情報をlog.datから標準出力にCSV形式で出力します
@@ -80,3 +81,5 @@ Windows用バイナリは[https://drive.google.com/folderview?id=0ByrAl6X3Khv2R0
 }}}
 
 最後の例では、ソフトウェアnull-modem(たとえば[http://sourceforge.net/projects/com0com/ com0com])と組み合わせて使用すると便利です。
+
+[http://www.raspberrypi.org/ RaspberryPi]用のバイナリは[https://drive.google.com/folderview?id=0ByrAl6X3Khv2MldDeXVFdTZaTGs&usp=sharing&tid=0ByrAl6X3Khv2S3h3VGRMTkl1T1U こちら]です。使い方はWindows版とほぼ同じですが、以下の点が異なります。1) 拡張子は.exeではなく.out、2) COMxではなく/dev/ttyACM0、3) /dev/ttyACM0を引数に伴うときはsudoでの実行が必要です。
