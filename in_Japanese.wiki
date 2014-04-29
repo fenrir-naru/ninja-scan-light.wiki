@@ -62,9 +62,21 @@ _ちょっとすごいロガー_ のハードをPCと[http://www.silabs.com/prod
 =おまけツール=
 
 _ちょっとすごいロガー_ によって記録された`log.dat`を解析するためのおまけツールを2つほどつけておきます。1つは_log_CSV_ で、可読性のあるCSVテキストフォーマットにログデータを変換するものです。もう一つは_log2ubx_ でGPS受信機からのデータに関連する部分のみを読み出し、UBXバイナリフォーマットに変換します。
-[http://code.google.com/p/ninja-scan-light/source/browse/#svn%2Ftrunk%2Ftool ツールのソースコード]は[http://opensource.org/licenses/BSD-3-Clause New BSD License]で公開します。またWindows用バイナリは[https://drive.google.com/folderview?id=0ByrAl6X3Khv2R09zbWNPMm1QdFU&usp=sharing&tid=0ByrAl6X3Khv2S3h3VGRMTkl1T1U こちら]に置いておきます。使い方は以下の例参照。
+[http://code.google.com/p/ninja-scan-light/source/browse/#svn%2Ftrunk%2Ftool ツールのソースコード]は[http://opensource.org/licenses/BSD-3-Clause New BSD License]で公開します。
+
+Windows用バイナリは[https://drive.google.com/folderview?id=0ByrAl6X3Khv2R09zbWNPMm1QdFU&usp=sharing&tid=0ByrAl6X3Khv2S3h3VGRMTkl1T1U こちら]に置いておきます。使い方は以下の例参照。
 
 {{{
-> log_CSV.exe log.dat --page=A # Aページ情報を標準出力にCSV形式で出します
-> log2ubx.exe log.dat # ubxファイルを生成します。
+# Aページ情報をlog.datから標準出力にCSV形式で出力します
+> log_CSV.exe log.dat --page=A 
+
+# USBで接続されCOMxとして認識されたNinjaScan-Lightから、Aページ情報を標準出力にCSV形式で出力します
+> log_CSV.exe COMx --in_sylphide=on --page=A
+
+> log2ubx.exe log.dat # log.ubxファイルをlod.datから生成します。
+
+# USBで接続されCOMxとして認識されたNinjaScan-Lightから、ubx情報をCOMyに出力します
+> log2ubx.exe COMx --in_sylphide=on --out=COMy
 }}}
+
+最後の例では、ソフトウェアnull-modem(たとえば[http://sourceforge.net/projects/com0com/ com0com])と組み合わせて使用すると便利です。
