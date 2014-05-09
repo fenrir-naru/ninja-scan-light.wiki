@@ -2,15 +2,16 @@
 
 =はじめに=
 
-_ちょっとすごいロガー_ (_!NinjaScan-Light_) はとても小さい (1.0 x 1.4 インチ、おおよそ 26 x 36 mm) の動き計測を主としたロガーです。
+_ちょっとすごいロガー_ (_!NinjaScan-Light_) はとても小さい (1.0 x 1.4 インチ、おおよそ 26 x 36 mm) の動き計測を主としたロガーです。3軸加速度、3軸角速度、3軸地磁気、位置、速度、気圧、気温を記録することができます。
+
 _ちょっとすごいロガー_ は
-1) USB接続機能を備えた Silicon Laboratories [http://www.silabs.com/products/mcu/usb/pages/c8051f38x.aspx C8051F381マイコン]、
-2) u-blox社製 [http://www.u-blox.com/en/gps-modules/pvt-modules/neo-6-family.html NEO-6シリーズGPS受信機]、
-3) 6自由度(3軸加速度、3軸角速度)の慣性センサのInvensense社製 [http://invensense.com/jp/mems/gyro/mpu6000.html MPU-6000]、
-4) 3軸の地磁気センサのFreescale社製[http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MAG3110 MAG3110]、
-5) 大気圧および温度センサのMeasurement specialties社製[http://www.meas-spec.com/product/t_product.aspx?id=8503 MS5611]、
-6) Li-Ion電池の充電機能を備えたLinear Technology社製パワー管理ICの [http://www.linear.com/product/LTC3550 LTC3550]、
-7) MicroSDHC、およびFAT32をサポートするMicroSDソケット、
+  # USB接続機能を備えた Silicon Laboratories [http://www.silabs.com/products/mcu/usb/pages/c8051f38x.aspx C8051F381マイコン]、
+  # u-blox社製 [http://www.u-blox.com/en/gps-modules/pvt-modules/neo-6-family.html NEO-6シリーズGPS受信機]、
+  # 6自由度(3軸加速度、3軸角速度)の慣性センサのInvensense社製 [http://invensense.com/jp/mems/gyro/mpu6000.html MPU-6000]、
+  # 3軸の地磁気センサのFreescale社製[http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MAG3110 MAG3110]、
+  # 大気圧および温度センサのMeasurement specialties社製[http://www.meas-spec.com/product/t_product.aspx?id=8503 MS5611]、
+  # Li-Ion電池の充電機能を備えたLinear Technology社製パワー管理ICの [http://www.linear.com/product/LTC3550 LTC3550]、
+  # MicroSDHC、およびFAT32をサポートするMicroSDソケット、
 によって構成されています。
 
 _ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log.dat`というファイルに保管します。そのファイルの内容はLogFileのページを参照してください。
