@@ -6,7 +6,7 @@ _ちょっとすごいロガー_ (_!NinjaScan-Light_) はとても小さい (1.0
 
 _ちょっとすごいロガー_ は
   # USB接続機能を備えた Silicon Laboratories [http://www.silabs.com/products/mcu/usb/pages/c8051f38x.aspx C8051F381マイコン]、
-  # u-blox社製 [http://www.u-blox.com/en/gps-modules/pvt-modules/neo-6-family.html NEO-6シリーズGPS受信機]、
+  # u-blox社製 [http://www.u-blox.com/en/gps-modules/pvt-modules/previous-generations/neo-6-family.html NEO-6シリーズGPS受信機]、
   # 6自由度(3軸加速度、3軸角速度)の慣性センサのInvensense社製 [http://invensense.com/jp/mems/gyro/mpu6000.html MPU-6000]、
   # 3軸の地磁気センサのFreescale社製[http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MAG3110 MAG3110]、
   # 大気圧および温度センサのMeasurement specialties社製[http://www.meas-spec.com/product/t_product.aspx?id=8503 MS5611]、
