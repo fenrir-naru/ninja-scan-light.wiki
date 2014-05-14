@@ -18,6 +18,9 @@ The major differences between _!NinjaScan-Slim_ and _!NinjaScan-Light_ are
   * connectability; _!NinjaScan-Light_ can provide data for telemetry, however, _!NinjaScan-Slim_ cannot.
 The other functions are the same. Both firmware are identical. 
 
+<img src="http://ninja-scan-light.googlecode.com/svn/trunk/board/NinjaScanSlim_RevB_with_battery.jpg" width="400px" />
+Photo of _!NinjaScan-Slim_ Rev.B (latest) with LiPo battery.
+
 =Board=
 
 <a href="http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanSlim-layout.png"><img src="http://ninja-scan-light.googlecode.com/svn/trunk/board/NinjaScanSlim-layout.png" width="300px" /></a>
