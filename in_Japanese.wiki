@@ -2,6 +2,8 @@
 
 =はじめに=
 
+<img src="http://ninja-scan-light.googlecode.com/svn/trunk/icon.png" width="400px" />
+
 _ちょっとすごいロガー_ (_!NinjaScan-Light_) はとても小さい (1.0 x 1.4 インチ、おおよそ 26 x 36 mm) の動き計測を主としたロガーです。3軸加速度、3軸角速度、3軸地磁気、位置、速度、気圧、気温を記録することができます。
 
 _ちょっとすごいロガー_ は
