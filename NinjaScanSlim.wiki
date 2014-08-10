@@ -54,7 +54,7 @@ Photo of _!NinjaScan-Slim_ Rev.B (latest) with LiPo battery.
 || LED4 || Blue || 1608 || 1 ||
 || R1, R2, R13 || 1K || 1005 || 3 ||
 || R3 || 470K || 1005 || 1 ||
-|| R4, R9, R10 || 2K || 1005 || 3 ||
+|| R4 _(Note A, see below)_, R9, R10 || 2K || 1005 || 3 ||
 || R5 || 150K || 1005 || 1 ||
 || R6 || 10K || 1005 || 1 ||
 || R7, R8 || (No-pop) || 1005 || 0 ||
@@ -62,6 +62,8 @@ Photo of _!NinjaScan-Slim_ Rev.B (latest) with LiPo battery.
 || U1 || [http://www.digikey.jp/product-detail/ja/ST1W008S4BR1500/670-2345-1-ND/2044305 ST1W008S4BR1500] || || 1 ||
 || U2 || u-blox [http://www.aliexpress.com/w/wholesale-max%25252d7q.html?SearchText=max-7q&CatId=0&shipCountry=jp&SortType=price_asc&filterCat=4099,515,523&groupsort=1 MAX-7Q] || || 1 ||
 || U3 || (No-pop) || || 0 ||
-|| U4 _(Note A, see below)_ || [http://www.meas-spec.com/product/t_product.aspx?id=8503 MS5611-01BA03] || LGA8 || 1 ||
+|| U4 _(Note B, see below)_ || [http://www.meas-spec.com/product/t_product.aspx?id=8503 MS5611-01BA03] || LGA8 || 1 ||
 
-  * _Note A_: If possible, [http://www.aliexpress.com/wholesale?SearchText=MS5611-01BA01 MS5611-01BA01], a previous version of MS5611-01BA03 and currently deprecated for new design, is recommended, because MS5611-01BA01 is easier to solder.
+
+  * _Note A_: LTC4080, the power management IC, has a function of over-charging protection. Its maximum time of continuous charging operation is approximately 4.5 hr. Thus, R4, which regulates charging current, value will be configured based on capacity of battery to be used and [http://www.linear.com/product/LTC4080 LTC4080] datasheet description.
+  * _Note B_: If possible, [http://www.aliexpress.com/wholesale?SearchText=MS5611-01BA01 MS5611-01BA01], a previous version of MS5611-01BA03 and currently deprecated for new design, is recommended, because MS5611-01BA01 is easier to solder.
