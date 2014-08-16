@@ -2,7 +2,7 @@
 
 = Introduction =
  
-_!NinjaScan-Slim_ is an extream-small (0.6 x 1.6 inch, approximately 15 x 41 mm) motion logger, which is smaller than _!NinjaScan-Light_.
+_!NinjaScan-Slim_ is an extream-small (0.6 x 1.6 inch, approximately 15 x 41 mm) motion logger, which is smaller than _[https://code.google.com/p/ninja-scan-light/ NinjaScan-Light]_.
 It consists of
 1) Silicon Laboratories [http://www.silabs.com/products/mcu/usb/pages/c8051f38x.aspx C8051F381] MCU providing USB connectability,
 2) u-blox [http://www.u-blox.com/en/gps-modules/pvt-modules/max-7.html MAX-7] series GPS receiver with an internal antenna,
