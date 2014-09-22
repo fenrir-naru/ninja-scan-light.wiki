@@ -21,7 +21,7 @@ _ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log
 <g:plusone size="medium"></g:plusone>
 
 =現在の進捗=
-  * 2014/8/26 弟分の[NinjaScanSlim もうちょっとすごいロガー]が非公式ですが [http://t.co/dSn2W4e6i8 @ina111]から買えるようになりました。
+  * 2014/8/26 弟分の[NinjaScanSlim もうちょっとすごいロガー]が非公式ですが [http://ina111.github.io/NinjaScan_GUI/index_ja.html @ina111]から買えるようになりました。
   * 2014/4/29 [https://drive.google.com/?usp=folder&authuser=0#folders/0ByrAl6X3Khv2MldDeXVFdTZaTGs Raspberry Pi用ツール]を追加しました。
   * 2014/4/19 ちょっとすごいロガーの弟分である、[NinjaScanSlim もうちょっとすごいロガー]を公開しました。
   * 2014/4/3 ちょっとすごいロガーを無線と組み合わせて使えるようにしました。下の大まかな使い方の8番目を見てみてください。
