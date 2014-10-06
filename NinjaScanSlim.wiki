@@ -1,7 +1,9 @@
 #summary NinjaScan-Slim is a little brother of NinjaScan-Light.
 
 = Introduction =
- 
+
+<img src="http://ninja-scan-light.googlecode.com/svn/trunk/icon_NinjaScan-Slim.png" width="400px" />
+
 _!NinjaScan-Slim_ is an extream-small (0.6 x 1.6 inch, approximately 15 x 41 mm) motion logger, which is smaller than _[https://code.google.com/p/ninja-scan-light/ NinjaScan-Light]_.
 It consists of
 1) Silicon Laboratories [http://www.silabs.com/products/mcu/usb/pages/c8051f38x.aspx C8051F381] MCU providing USB connectability,
