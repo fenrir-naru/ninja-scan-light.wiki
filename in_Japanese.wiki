@@ -47,12 +47,12 @@ _ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log
 =基板=
 ==ハード==
 <a href="http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanLight-board_impl.jpg"><img src="http://ninja-scan-light.googlecode.com/svn/trunk/board/NinjaScanLight-board_impl-thumb.jpg" width="400px" /></a>
-Rev.A基板の写真
+Ver.1 Rev.A基板の写真
 
 <img src="http://ninja-scan-light.googlecode.com/svn/trunk/board/NinjaScanLight-layout.png" width="400px" />
-Rev.B基板(最新)のアートワーク
+Ver.1 Rev.B基板のアートワーク
 
-基板をデザインしたソフトである[http://www.cadsoftusa.com/ EagleCAD]のデータファイルとして、[http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanLight.sch 回路図] ならびに [http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanLight.brd レイアウト]を公開しています。必要となる部品は[BOM]にまとめてあります。基板のデータは[http://creativecommons.org/licenses/by-sa/3.0/ Creative Commons 3.0 BY-SA]のライセンスで公開します。
+基板をデザインしたソフトである[http://www.cadsoftusa.com/ EagleCAD]のデータファイルとして、ver.1 [http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanLight.sch 回路図] ならびに [http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanLight.brd レイアウト]、およびver.2 [http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanLight2.sch 回路図] ならびに [http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanLight2.brd レイアウト]を公開しています。必要となる部品は[BOM]にまとめてあります。基板のデータは[http://creativecommons.org/licenses/by-sa/3.0/ Creative Commons 3.0 BY-SA]のライセンスで公開します。
 
 ==ソフト==
 ハード上で動くソフトをビルドするには[http://sdcc.sourceforge.net/ sdcc] (テストはsdccの[http://sourceforge.net/projects/sdcc/files/sdcc/3.3.0/ ver 3.3.0 #8604]を使っています)をインストールして、ダウンロードした[http://code.google.com/p/ninja-scan-light/source/browse/#svn%2Ftrunk%2Ffirmware コード]の"firmware/ver1"、または"firmware/ver2"(ver.2のとき)、ディレクトリで"make"してください。`NinjaScanLight.hex`または`NinjaScanLight2.hex`というファイルが生成されます。これらのコードは[http://elm-chan.org/fsw/ff/00index_e.html ChanさんのFatfs FATファイルシステムのコード]を除いて、[http://opensource.org/licenses/BSD-3-Clause New BSD License]で公開します。参考のためにビルド済みのバイナリは[https://drive.google.com/folderview?id=0ByrAl6X3Khv2OTBac2NUUEg4anM&usp=sharing&tid=0ByrAl6X3Khv2S3h3VGRMTkl1T1U ここ]においておきます。
