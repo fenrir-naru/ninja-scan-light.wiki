@@ -9,8 +9,8 @@ _ちょっとすごいロガー_ (_!NinjaScan-Light_) はとても小さい (1.0
 _ちょっとすごいロガー_ は
   # USB接続機能を備えた Silicon Laboratories [http://www.silabs.com/products/mcu/usb/pages/c8051f38x.aspx C8051F381マイコン]、
   # u-blox社製 [http://www.u-blox.com/en/gps-modules/pvt-modules/previous-generations/neo-6-family.html NEO-6シリーズGPS受信機]、
-  # 6自由度(3軸加速度、3軸角速度)の慣性センサのInvensense社製 [http://invensense.com/jp/mems/gyro/mpu6000.html MPU-6000]、
-  # 3軸の地磁気センサのFreescale社製[http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MAG3110 MAG3110]、
+  # 6自由度(3軸加速度、3軸角速度)の慣性センサのInvensense社製 [http://invensense.com/jp/mems/gyro/mpu6000.html MPU-6000] (ver.1)、またはInvensense社製 [http://invensense.com/jp/mems/gyro/mpu9250.html MPU-9250] (ver.2)、
+  # 3軸の地磁気センサのFreescale社製[http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MAG3110 MAG3110]、またはInvensense社製 [http://invensense.com/jp/mems/gyro/mpu9250.html MPU-9250] (ver.2)、
   # 大気圧および温度センサのMeasurement specialties社製[http://www.meas-spec.com/product/t_product.aspx?id=8503 MS5611]、
   # Li-Ion電池の充電機能を備えたLinear Technology社製パワー管理ICの [http://www.linear.com/product/LTC3550 LTC3550]、
   # MicroSDHC、およびFAT32をサポートするMicroSDソケット、
@@ -21,6 +21,7 @@ _ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log
 <g:plusone size="medium"></g:plusone>
 
 =現在の進捗=
+  * 2015/1/10 _ちょっとすごいロガー2_ (別名 _!NinjaScan-Light2_ 、 _!NinjaScan-Light_ ver.2)をリリースしました。_ちょっとすごいロガー2_ は、これまでの _ちょっとすごいロガー_ のMPU-6000とMAG3110の組み合わせを、MPU-9250単体に置き換えたものです。_ちょっとすごいロガー2_ の使い方は完全に__ちょっとすごいロガー_ と同じです。
   * 2014/8/26 弟分の[NinjaScanSlim もうちょっとすごいロガー]が非公式ですが [http://ina111.github.io/NinjaScan_GUI/index_ja.html @ina111]から買えるようになりました。
   * 2014/4/29 [https://drive.google.com/?usp=folder&authuser=0#folders/0ByrAl6X3Khv2MldDeXVFdTZaTGs Raspberry Pi用ツール]を追加しました。
   * 2014/4/19 ちょっとすごいロガーの弟分である、[NinjaScanSlim もうちょっとすごいロガー]を公開しました。
@@ -54,7 +55,7 @@ Rev.B基板(最新)のアートワーク
 基板をデザインしたソフトである[http://www.cadsoftusa.com/ EagleCAD]のデータファイルとして、[http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanLight.sch 回路図] ならびに [http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanLight.brd レイアウト]を公開しています。必要となる部品は[BOM]にまとめてあります。基板のデータは[http://creativecommons.org/licenses/by-sa/3.0/ Creative Commons 3.0 BY-SA]のライセンスで公開します。
 
 ==ソフト==
-ハード上で動くソフトをビルドするには[http://sdcc.sourceforge.net/ sdcc] (テストはsdccの[http://sourceforge.net/projects/sdcc/files/sdcc/3.3.0/ ver 3.3.0 #8604]を使っています)をインストールして、ダウンロードした[http://code.google.com/p/ninja-scan-light/source/browse/#svn%2Ftrunk%2Ffirmware コード]の"firmware"ディレクトリで"make"してください。`NinjaScanLight.hex`というファイルが生成されます。これらのコードは[http://elm-chan.org/fsw/ff/00index_e.html ChanさんのFatfs FATファイルシステムのコード]を除いて、[http://opensource.org/licenses/BSD-3-Clause New BSD License]で公開します。参考のためにビルド済みのバイナリは[https://drive.google.com/folderview?id=0ByrAl6X3Khv2OTBac2NUUEg4anM&usp=sharing&tid=0ByrAl6X3Khv2S3h3VGRMTkl1T1U ここ]においておきます。
+ハード上で動くソフトをビルドするには[http://sdcc.sourceforge.net/ sdcc] (テストはsdccの[http://sourceforge.net/projects/sdcc/files/sdcc/3.3.0/ ver 3.3.0 #8604]を使っています)をインストールして、ダウンロードした[http://code.google.com/p/ninja-scan-light/source/browse/#svn%2Ftrunk%2Ffirmware コード]の"firmware/ver1"、または"firmware/ver2"(ver.2のとき)、ディレクトリで"make"してください。`NinjaScanLight.hex`または`NinjaScanLight2.hex`というファイルが生成されます。これらのコードは[http://elm-chan.org/fsw/ff/00index_e.html ChanさんのFatfs FATファイルシステムのコード]を除いて、[http://opensource.org/licenses/BSD-3-Clause New BSD License]で公開します。参考のためにビルド済みのバイナリは[https://drive.google.com/folderview?id=0ByrAl6X3Khv2OTBac2NUUEg4anM&usp=sharing&tid=0ByrAl6X3Khv2S3h3VGRMTkl1T1U ここ]においておきます。
 
 ==ソフトをハードに焼きこむ方法==
 _ちょっとすごいロガー_ のハードをPCと[http://www.silabs.com/products/mcu/pages/usbdebug.aspx USB debug adapter (UDA)]、またはその互換品を使って接続してください。最低限、以下の表にあげた接続をしてください。その後、[http://www.silabs.com/products/mcu/Pages/8-bit-microcontroller-software.aspx#flash Flash Programming Utilities]を使って書き込んでください。UDAはUSBハブを介さず、直接PCと接続することをお勧めします。
