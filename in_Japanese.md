@@ -21,25 +21,26 @@ _ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log
 
 
 # 現在の進捗
-  * 2015/1/10 _ちょっとすごいロガー2_ (別名 _NinjaScan-Light2_ 、 _NinjaScan-Light_ ver.2)をリリースしました。_ちょっとすごいロガー2_ は、これまでの _ちょっとすごいロガー_ のMPU-6000とMAG3110の組み合わせを、MPU-9250単体に置き換えたものです。_ちょっとすごいロガー2_ の使い方は完全にちょっとすごいロガー~~と同じです。
+  * 2015/3/27 Google Codeが閉鎖される予定とのことで、githubへの引っ越しを進めています。
+  * 2015/1/10 _ちょっとすごいロガー2_ (別名 _NinjaScan-Light2_ 、 _NinjaScan-Light_ ver.2)をリリースしました。_ちょっとすごいロガー2_ は、これまでの _ちょっとすごいロガー_ のMPU-6000とMAG3110の組み合わせを、MPU-9250単体に置き換えたものです。_ちょっとすごいロガー2_ の使い方は完全に _ちょっとすごいロガー_ と同じです。
   * 2014/8/26 弟分の[もうちょっとすごいロガー](NinjaScanSlim.md)が非公式ですが [@ina111](http://ina111.github.io/NinjaScan_GUI/index_ja.html)から買えるようになりました。
   * 2014/4/29 [Raspberry Pi用ツール](https://drive.google.com/?usp=folder&authuser=0#folders/0ByrAl6X3Khv2MldDeXVFdTZaTGs)を追加しました。
   * 2014/4/19 ちょっとすごいロガーの弟分である、[もうちょっとすごいロガー](NinjaScanSlim.md)を公開しました。
   * 2014/4/3 ちょっとすごいロガーを無線と組み合わせて使えるようにしました。下の大まかな使い方の8番目を見てみてください。
   * 2014/3/26 ちょっとすごいロガーが非公式ですが [@ina111](http://www.ina111.org/ninjascan-light)から買えるようになりました。
-  * 2014/3/7 [github](https://github.com/fenrir-naru/ninja-scan-light)でも公開をはじめました。githubのmasterブランチのHEADは _r135 (on Google Code) に対応します~~自動更新で最新版に対応します。
+  * 2014/3/7 [github](https://github.com/fenrir-naru/ninja-scan-light)でも公開をはじめました。githubのmasterブランチのHEADは ~~r135に対応します~~ 自動更新で最新版に対応します。
   * 2014/3/3 [upverter](https://upverter.com/fenrir-naru/f4fda479aaf5f178/ninja-scan-light/)というサービスで回路図やレイアウトを見れるようにしてみました。
   * 2013/11/1 完成しました!
-  * 2013/10/25 Silicon Laboratoriesによって、USBのProduct ID (PID)が\_ちょっとすごいロガー_ 用に割り当てられました。r106 (on Google Code) の変更で反映しています。~~
+  * 2013/10/25 Silicon Laboratoriesによって、USBのProduct ID (PID)が _ちょっとすごいロガー_ 用に割り当てられました。r106の変更で反映しています。
 
 # おおまかな使い方
-  1. FAT16/32でフォーマットしたMicroSD(HC)を\_ちょっとすごいロガー_のMicroSDソケットに挿入してください。
-  1._ちょっとすごいロガー_の電源を入れましょう。2通りの電源をサポートしています。1つはJST-ZH (CON1)に接続した1セルのLi-Ion電池です。もう一方はUSB micro-B (CON2)によるUSB電源ケーブルを使った給電です。USBケーブルを使ってPCと接続する場合、電源のみを供給し、データ通信を行わないケーブルを使用してください。そのようなケーブルがなくとも、USBケーブルで接続するタイプのバッテリを使うのが簡単です。
+  1. FAT16/32でフォーマットしたMicroSD(HC)を _ちょっとすごいロガー_のMicroSDソケットに挿入してください。
+  1. _ちょっとすごいロガー_の電源を入れましょう。2通りの電源をサポートしています。1つはJST-ZH (CON1)に接続した1セルのLi-Ion電池です。もう一方はUSB micro-B (CON2)によるUSB電源ケーブルを使った給電です。USBケーブルを使ってPCと接続する場合、電源のみを供給し、データ通信を行わないケーブルを使用してください。そのようなケーブルがなくとも、USBケーブルで接続するタイプのバッテリを使うのが簡単です。
   1. ログを自動的に取り出します。LED3で動作状態をチェックできます。正常に動作していれば、LED3が3度チカチカ点滅する動作を約10秒おきに繰り返します。
-  1._ちょっとすごいロガー_の電源を切ってください。MicroSD(HC)には`log.dat`というファイルができているはずです。
-  1. MicroSD(HC)リーダーがない場合も大丈夫です。MicroSD(HC)を\_ちょっとすごいロガー_ に挿入したまま _ちょっとすごいロガー_ をUSBケーブル(データ通信も行うもの)でPCと繋いでみてください。_ちょっとすごいロガー_ がディスクとして認識され、MicroSD(HC)の中の`log.dat`が読み込めます。
-  1. Li-Ionバッテリの充電器をわざわざ用意する必要はありません。Li-Ionバッテリを\_ちょっとすごいロガー_につないだまま、USBケーブルからも\_ちょっとすごいロガー_ に給電することでLi-Ionバッテリが充電されます。バッテリが完全に充電されるとLED2が消えます。
-  1. _ちょっとすごいロガー_ をPCのセンサユニットとして使うこともできます。MicroSD(HC)を挿入しないで\_ちょっとすごいロガー_をPCとUSBケーブル(データ通信もできるもの)で接続してみてください\_ちょっとすごいロガー_ が[ドライバファイル(inf)](http://ninja-scan-light.googlecode.com/svn/trunk/firmware/inf/NinjaScanLight_CDC.inf)を使うことでシリアルポートとして認識されます。そこには[USBSerialDumpFormat](USBSerialDumpFormat.md)で定義されたセンサデータがリアルタイムでPCに送られます。
+  1. _ちょっとすごいロガー_の電源を切ってください。MicroSD(HC)には`log.dat`というファイルができているはずです。
+  1. MicroSD(HC)リーダーがない場合も大丈夫です。MicroSD(HC)を _ちょっとすごいロガー_ に挿入したまま _ちょっとすごいロガー_ をUSBケーブル(データ通信も行うもの)でPCと繋いでみてください。 _ちょっとすごいロガー_ がディスクとして認識され、MicroSD(HC)の中の`log.dat`が読み込めます。
+  1. Li-Ionバッテリの充電器をわざわざ用意する必要はありません。Li-Ionバッテリを _ちょっとすごいロガー_につないだまま、USBケーブルからも _ちょっとすごいロガー_ に給電することでLi-Ionバッテリが充電されます。バッテリが完全に充電されるとLED2が消えます。
+  1. _ちょっとすごいロガー_ をPCのセンサユニットとして使うこともできます。MicroSD(HC)を挿入しないで _ちょっとすごいロガー_をPCとUSBケーブル(データ通信もできるもの)で接続してみてください _ちょっとすごいロガー_ が[ドライバファイル(inf)](http://ninja-scan-light.googlecode.com/svn/trunk/firmware/inf/NinjaScanLight_CDC.inf)を使うことでシリアルポートとして認識されます。そこには[USBSerialDumpFormat](USBSerialDumpFormat.md)で定義されたセンサデータがリアルタイムでPCに送られます。
   1. _ちょっとすごいロガー_ をXBeeなどの無線でモニタすることもできます。テレメトリ用のデータがCON3の9番ピンに引き出されたMCUのUART1 TXから送信されています。送信されるデータは[USBSerialDumpFormat](USBSerialDumpFormat.md)のフォーマットに準じ、その内容は間引きされたA, P, Mページ、およびNAV-SOLのみで構成されたGページです。UART1のスペックは 9600 bps, 8-bit, no parity, 1 stop bitであり、信号のH/Lレベルは 3.3V / 0Vです。CON3の2番ピン、および4番ピンは、9番ピンに引き出されたUART1 TXと組み合わせて使うことができるGNDです。 CON3の3番ピンは無線のVCC(+3.3V)として使うことができます。
 
 [動作モード](OperationModes.md)も参考にしてみてください。
@@ -68,7 +69,7 @@ _ちょっとすごいロガー_ のハードをPCと[USB debug adapter (UDA)](h
 
 # おまけツール
 
-_ちょっとすごいロガー_ によって記録された`log.dat`を解析するためのおまけツールを2つほどつけておきます。1つは\_log\_CSV_で、可読性のあるCSVテキストフォーマットにログデータを変換するものです。もう一つは\_log2ubx_ でGPS受信機からのデータに関連する部分のみを読み出し、UBXバイナリフォーマットに変換します。
+_ちょっとすごいロガー_ によって記録された`log.dat`を解析するためのおまけツールを2つほどつけておきます。1つは _log\_CSV_ で、可読性のあるCSVテキストフォーマットにログデータを変換するものです。もう一つは _log2ubx_ でGPS受信機からのデータに関連する部分のみを読み出し、UBXバイナリフォーマットに変換します。
 [ツールのソースコード](http://code.google.com/p/ninja-scan-light/source/browse/#svn%2Ftrunk%2Ftool)は[New BSD License](http://opensource.org/licenses/BSD-3-Clause)で公開します。
 
 Windows用バイナリは[こちら](https://drive.google.com/folderview?id=0ByrAl6X3Khv2RTlCVmxrUF9Ja2s&usp=sharing&tid=0ByrAl6X3Khv2S3h3VGRMTkl1T1U)に置いておきます。使い方は以下の例参照。
