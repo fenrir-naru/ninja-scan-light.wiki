@@ -21,7 +21,7 @@ _ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log
 
 
 # 現在の進捗
-  * 2015/3/27 Google Codeが閉鎖される予定とのことで、githubへの引っ越しを進めています。
+  * 2015/3/27 Google Codeが閉鎖される予定とのことで、githubへの引っ越しをしました。
   * 2015/1/10 _ちょっとすごいロガー2_ (別名 _NinjaScan-Light2_ 、 _NinjaScan-Light_ ver.2)をリリースしました。_ちょっとすごいロガー2_ は、これまでの _ちょっとすごいロガー_ のMPU-6000とMAG3110の組み合わせを、MPU-9250単体に置き換えたものです。_ちょっとすごいロガー2_ の使い方は完全に _ちょっとすごいロガー_ と同じです。
   * 2014/8/26 弟分の[[もうちょっとすごいロガー|NinjaScanSlim]]が非公式ですが [@ina111](http://ina111.github.io/NinjaScan_GUI/index_ja.html)から買えるようになりました。
   * 2014/4/29 [Raspberry Pi用ツール](https://drive.google.com/?usp=folder&authuser=0#folders/0ByrAl6X3Khv2MldDeXVFdTZaTGs)を追加しました。

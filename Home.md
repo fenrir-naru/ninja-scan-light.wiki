@@ -20,7 +20,7 @@ _NinjaScan-Light_ records motion data obtained with the above sensors into a log
 
 
 # Current status
-  * 27/Mar/2015 Project home is moving to github due to shutdowning of google code. 
+  * 27/Mar/2015 Project home has been moved to github due to shutdowning of google code. 
   * 10/Jan/2015 _NinjaScan-Light2_ (_NinjaScan-Light_ ver.2) has been released. _NinjaScan-Light2_ is changed with a MPU-9250 inertial and magnetic combination sensor instead of MPU-6000 and MAG3110 of original _NinjaScan-Light_ (ver.1). _NinjaScan-Light2_ usage is completely the same as _NinjaScan-Light_.
   * 26/Aug/2014 Unofficial distribution of _[[NinjaScan-Slim|NinjaScanSlim]]_ started by [@ina111](http://ina111.github.io/NinjaScan_GUI/).
   * 20/Jul/2014 Add [a cute icon](http://ninja-scan-light.googlecode.com/svn/trunk/icon.png) drawn by @otokasey.
