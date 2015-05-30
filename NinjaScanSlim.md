@@ -2,7 +2,7 @@
 
 <img src='https://raw.githubusercontent.com/fenrir-naru/ninja-scan-light/master/icon_NinjaScan-Slim.png' width='400px' />
 
-_NinjaScan-Slim_ is an extream-small (0.6 x 1.6 inch, approximately 15 x 41 mm) motion logger, which is smaller than _[NinjaScan-Light](https://code.google.com/p/ninja-scan-light/)_.
+_NinjaScan-Slim_ is an extream-small (0.6 x 1.6 inch, approximately 15 x 41 mm) motion logger, which is smaller than _[NinjaScan-Light](https://github.com/fenrir-naru/ninja-scan-light/wiki)_.
 It consists of
 1) Silicon Laboratories [C8051F381](http://www.silabs.com/products/mcu/usb/pages/c8051f38x.aspx) MCU providing USB connectability,
 2) u-blox [MAX-7](http://www.u-blox.com/en/gps-modules/pvt-modules/max-7.html) series GPS receiver with an internal antenna,
@@ -25,7 +25,7 @@ Photo of _NinjaScan-Slim_ Rev.B (latest) with LiPo battery.
 
 <a href='https://github.com/fenrir-naru/ninja-scan-light/blob/master/board/NinjaScanSlim-layout.png'><img src='https://raw.githubusercontent.com/fenrir-naru/ninja-scan-light/master/board/NinjaScanSlim-layout.png' width='300px' /></a>
 
-[EagleCAD](http://www.cadsoftusa.com/) files are available ([schematics](http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanSlim.sch) and [layout](http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanSlim.brd)).
+[EagleCAD](http://www.cadsoftusa.com/) files are available ([schematics](https://github.com/fenrir-naru/ninja-scan-light/blob/master/board/NinjaScanSlim.sch) and [layout](https://github.com/fenrir-naru/ninja-scan-light/blob/master/board/NinjaScanSlim.brd)).
 
 ## BOM
 <a href='https://github.com/fenrir-naru/ninja-scan-light/blob/master/board/NinjaScanSlim-layout_BOM.png'><img src='https://raw.githubusercontent.com/fenrir-naru/ninja-scan-light/master/board/NinjaScanSlim-layout_BOM.png' width='300px' /></a>

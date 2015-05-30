@@ -40,7 +40,7 @@ _ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log
   1. _ちょっとすごいロガー_の電源を切ってください。MicroSD(HC)には`log.dat`というファイルができているはずです。
   1. MicroSD(HC)リーダーがない場合も大丈夫です。MicroSD(HC)を _ちょっとすごいロガー_ に挿入したまま _ちょっとすごいロガー_ をUSBケーブル(データ通信も行うもの)でPCと繋いでみてください。 _ちょっとすごいロガー_ がディスクとして認識され、MicroSD(HC)の中の`log.dat`が読み込めます。
   1. Li-Ionバッテリの充電器をわざわざ用意する必要はありません。Li-Ionバッテリを _ちょっとすごいロガー_につないだまま、USBケーブルからも _ちょっとすごいロガー_ に給電することでLi-Ionバッテリが充電されます。バッテリが完全に充電されるとLED2が消えます。
-  1. _ちょっとすごいロガー_ をPCのセンサユニットとして使うこともできます。MicroSD(HC)を挿入しないで _ちょっとすごいロガー_をPCとUSBケーブル(データ通信もできるもの)で接続してみてください _ちょっとすごいロガー_ が[ドライバファイル(inf)](http://ninja-scan-light.googlecode.com/svn/trunk/firmware/inf/NinjaScanLight_CDC.inf)を使うことでシリアルポートとして認識されます。そこには[[USBSerialDumpFormat|USBSerialDumpFormat]]で定義されたセンサデータがリアルタイムでPCに送られます。
+  1. _ちょっとすごいロガー_ をPCのセンサユニットとして使うこともできます。MicroSD(HC)を挿入しないで _ちょっとすごいロガー_をPCとUSBケーブル(データ通信もできるもの)で接続してみてください _ちょっとすごいロガー_ が[ドライバファイル(inf)](https://raw.githubusercontent.com/fenrir-naru/ninja-scan-light/master/firmware/inf/NinjaScanLight_CDC.inf)を使うことでシリアルポートとして認識されます。そこには[[USBSerialDumpFormat|USBSerialDumpFormat]]で定義されたセンサデータがリアルタイムでPCに送られます。
   1. _ちょっとすごいロガー_ をXBeeなどの無線でモニタすることもできます。テレメトリ用のデータがCON3の9番ピンに引き出されたMCUのUART1 TXから送信されています。送信されるデータは[[USBSerialDumpFormat|USBSerialDumpFormat]]のフォーマットに準じ、その内容は間引きされたA, P, Mページ、およびNAV-SOLのみで構成されたGページです。UART1のスペックは 9600 bps, 8-bit, no parity, 1 stop bitであり、信号のH/Lレベルは 3.3V / 0Vです。CON3の2番ピン、および4番ピンは、9番ピンに引き出されたUART1 TXと組み合わせて使うことができるGNDです。 CON3の3番ピンは無線のVCC(+3.3V)として使うことができます。
 
 [[動作モード|OperationModes]]も参考にしてみてください。
@@ -53,10 +53,10 @@ Ver.1 Rev.A基板の写真
 <img src='https://raw.githubusercontent.com/fenrir-naru/ninja-scan-light/master/board/NinjaScanLight-layout.png' width='400px' />
 Ver.1 Rev.B基板のアートワーク
 
-基板をデザインしたソフトである[EagleCAD](http://www.cadsoftusa.com/)のデータファイルとして、ver.1 [回路図](http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanLight.sch) ならびに [レイアウト](http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanLight.brd)、およびver.2 [回路図](http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanLight2.sch) ならびに [レイアウト](http://code.google.com/p/ninja-scan-light/source/browse/trunk/board/NinjaScanLight2.brd)を公開しています。必要となる部品は[[BOM|BOM]]にまとめてあります。基板のデータは[Creative Commons 3.0 BY-SA](http://creativecommons.org/licenses/by-sa/3.0/)のライセンスで公開します。
+基板をデザインしたソフトである[EagleCAD](http://www.cadsoftusa.com/)のデータファイルとして、ver.1 [回路図](https://github.com/fenrir-naru/ninja-scan-light/blob/master/board/NinjaScanLight.sch) ならびに [レイアウト](https://github.com/fenrir-naru/ninja-scan-light/blob/master/board/NinjaScanLight.brd)、およびver.2 [回路図](https://github.com/fenrir-naru/ninja-scan-light/blob/master/board/NinjaScanLight2.sch) ならびに [レイアウト](https://github.com/fenrir-naru/ninja-scan-light/blob/master/board/NinjaScanLight2.brd)を公開しています。必要となる部品は[[BOM|BOM]]にまとめてあります。基板のデータは[Creative Commons 3.0 BY-SA](http://creativecommons.org/licenses/by-sa/3.0/)のライセンスで公開します。
 
 ## ソフト
-ハード上で動くソフトをビルドするには[sdcc](http://sdcc.sourceforge.net/) (テストはsdccの[ver 3.3.0 #8604](http://sourceforge.net/projects/sdcc/files/sdcc/3.3.0/)を使っています)をインストールして、ダウンロードした[コード](http://code.google.com/p/ninja-scan-light/source/browse/#svn%2Ftrunk%2Ffirmware)の"firmware/ver1"、または"firmware/ver2"(ver.2のとき)、ディレクトリで"make"してください。`NinjaScanLight.hex`または`NinjaScanLight2.hex`というファイルが生成されます。これらのコードは[ChanさんのFatfs FATファイルシステムのコード](http://elm-chan.org/fsw/ff/00index_e.html)を除いて、[New BSD License](http://opensource.org/licenses/BSD-3-Clause)で公開します。参考のためにビルド済みのバイナリは[ここ](https://drive.google.com/folderview?id=0ByrAl6X3Khv2OTBac2NUUEg4anM&usp=sharing&tid=0ByrAl6X3Khv2S3h3VGRMTkl1T1U)においておきます。
+ハード上で動くソフトをビルドするには[sdcc](http://sdcc.sourceforge.net/) (テストはsdccの[ver 3.3.0 #8604](http://sourceforge.net/projects/sdcc/files/sdcc/3.3.0/)を使っています)をインストールして、ダウンロードした[コード](https://github.com/fenrir-naru/ninja-scan-light/tree/master/firmware)の"firmware/ver1"、または"firmware/ver2"(ver.2のとき)、ディレクトリで"make"してください。`NinjaScanLight.hex`または`NinjaScanLight2.hex`というファイルが生成されます。これらのコードは[ChanさんのFatfs FATファイルシステムのコード](http://elm-chan.org/fsw/ff/00index_e.html)を除いて、[New BSD License](http://opensource.org/licenses/BSD-3-Clause)で公開します。参考のためにビルド済みのバイナリは[ここ](https://drive.google.com/folderview?id=0ByrAl6X3Khv2OTBac2NUUEg4anM&usp=sharing&tid=0ByrAl6X3Khv2S3h3VGRMTkl1T1U)においておきます。
 
 ## ソフトをハードに焼きこむ方法
 _ちょっとすごいロガー_ のハードをPCと[USB debug adapter (UDA)](http://www.silabs.com/products/mcu/pages/usbdebug.aspx)、またはその互換品を使って接続してください。最低限、以下の表にあげた接続をしてください。その後、[Flash Programming Utilities](http://www.silabs.com/products/mcu/Pages/8-bit-microcontroller-software.aspx#flash)を使って書き込んでください。UDAはUSBハブを介さず、直接PCと接続することをお勧めします。
@@ -70,7 +70,7 @@ _ちょっとすごいロガー_ のハードをPCと[USB debug adapter (UDA)](h
 # おまけツール
 
 _ちょっとすごいロガー_ によって記録された`log.dat`を解析するためのおまけツールを2つほどつけておきます。1つは _log\_CSV_ で、可読性のあるCSVテキストフォーマットにログデータを変換するものです。もう一つは _log2ubx_ でGPS受信機からのデータに関連する部分のみを読み出し、UBXバイナリフォーマットに変換します。
-[ツールのソースコード](http://code.google.com/p/ninja-scan-light/source/browse/#svn%2Ftrunk%2Ftool)は[New BSD License](http://opensource.org/licenses/BSD-3-Clause)で公開します。
+[ツールのソースコード](https://github.com/fenrir-naru/ninja-scan-light/tree/master/tool)は[New BSD License](http://opensource.org/licenses/BSD-3-Clause)で公開します。
 
 Windows用バイナリは[こちら](https://drive.google.com/folderview?id=0ByrAl6X3Khv2RTlCVmxrUF9Ja2s&usp=sharing&tid=0ByrAl6X3Khv2S3h3VGRMTkl1T1U)に置いておきます。使い方は以下の例参照。
 
