@@ -72,8 +72,10 @@ Connect a _NinjaScan-Light_ board and a PC via [USB debug adapter (UDA)](http://
 # Tools
 <a href='https://travis-ci.org/fenrir-naru/ninja-scan-light'><img src='https://travis-ci.org/fenrir-naru/ninja-scan-light.svg?branch=master' /></a>
 
-This project provides two tools to analyze `log.dat` logged with _NinjaScan-Light_. One is _log\_CSV_, which parses log file and generate a CSV format text file, and the other is _log2ubx_, which also parses log file and divide GPS part into a UBX format binary file.
+This project provides two tools to analyze `log.dat` logged with _NinjaScan-Light_. One is _log\_CSV_, which parses log file and generate a CSV format text file, and the other is _log2ubx_, which also parses log file and divide GPS part into a UBX format binary file. 
 [The tool code](https://github.com/fenrir-naru/ninja-scan-light/tree/master/tool) is also published under [New BSD License](http://opensource.org/licenses/BSD-3-Clause).
+
+(17/Jun/2015 Update: Additional tool [_INS\_GPS_](https://github.com/fenrir-naru/ninja-scan-light/blob/master/tool/INS_GPS.cpp) is currently experimental. Part of _INS\_GPS_ code is published under [GPL ver.3](http://www.gnu.org/licenses/).)
 
 The binaries for Windows is [here](https://drive.google.com/folderview?id=0ByrAl6X3Khv2RTlCVmxrUF9Ja2s&usp=sharing&tid=0ByrAl6X3Khv2S3h3VGRMTkl1T1U). How to use is seeing below.
 

@@ -72,6 +72,8 @@ _ちょっとすごいロガー_ のハードをPCと[USB debug adapter (UDA)](h
 _ちょっとすごいロガー_ によって記録された`log.dat`を解析するためのおまけツールを2つほどつけておきます。1つは _log\_CSV_ で、可読性のあるCSVテキストフォーマットにログデータを変換するものです。もう一つは _log2ubx_ でGPS受信機からのデータに関連する部分のみを読み出し、UBXバイナリフォーマットに変換します。
 [ツールのソースコード](https://github.com/fenrir-naru/ninja-scan-light/tree/master/tool)は[New BSD License](http://opensource.org/licenses/BSD-3-Clause)で公開します。
 
+(17/Jun/2015 更新: 別のツールとして [_INS\_GPS_](https://github.com/fenrir-naru/ninja-scan-light/blob/master/tool/INS_GPS.cpp)がありますが、現在実験的に公開しています。 _INS\_GPS_ のコードの一部は [GPL ver.3](http://www.gnu.org/licenses/) で公開しています。)
+
 Windows用バイナリは[こちら](https://drive.google.com/folderview?id=0ByrAl6X3Khv2RTlCVmxrUF9Ja2s&usp=sharing&tid=0ByrAl6X3Khv2S3h3VGRMTkl1T1U)に置いておきます。使い方は以下の例参照。
 
 ```
