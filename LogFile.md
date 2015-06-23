@@ -8,14 +8,14 @@ The _A_ page's format is defined as:
 | 0               | 'A', header of _A_ page | 0x41        | 'A'                 |
 | 1               | Least significant byte of internal count, unsigned | 0xC8        | 200                 |
 | [2-5]           | GPS time of week, milliseconds, unsigned, little endian | 0xD0 0x1B 0x00 0x00 | 7120                |
-| [6-8]           | MPU-6000 X-axis accelerometer converted value, unsigned, big endian | 0x00 0x12 0x34 | 4660                |
-| [9-11]          | MPU-6000 Y-axis accelerometer converted value, unsigned, big endian | 0x00 0x12 0x34 | 4660                |
-| [12-14]         | MPU-6000 Z-axis accelerometer converted value, unsigned, big endian | 0x00 0x12 0x34 | 4660                |
-| [15-17]         | MPU-6000 X-axis gyro converted value, unsigned, big endian | 0x00 0x12 0x34 | 4660                |
-| [18-20]         | MPU-6000 Y-axis gyro converted value, unsigned, big endian | 0x00 0x12 0x34 | 4660                |
-| [21-23]         | MPU-6000 Z-axis gyro converted value, unsigned, big endian | 0x00 0x12 0x34 | 4660                |
+| [6-8]           | MPU-6000/9250 X-axis accelerometer converted value, unsigned, big endian | 0x00 0x12 0x34 | 4660                |
+| [9-11]          | MPU-6000/9250 Y-axis accelerometer converted value, unsigned, big endian | 0x00 0x12 0x34 | 4660                |
+| [12-14]         | MPU-6000/9250 Z-axis accelerometer converted value, unsigned, big endian | 0x00 0x12 0x34 | 4660                |
+| [15-17]         | MPU-6000/9250 X-axis gyro converted value, unsigned, big endian | 0x00 0x12 0x34 | 4660                |
+| [18-20]         | MPU-6000/9250 Y-axis gyro converted value, unsigned, big endian | 0x00 0x12 0x34 | 4660                |
+| [21-23]         | MPU-6000/9250 Z-axis gyro converted value, unsigned, big endian | 0x00 0x12 0x34 | 4660                |
 | [24-29]         | (Unused)        | 0x00 0x00 0x00 | 0                   |
-| [30-31]         | MPU-6000 temperature converted value, unsigned, little endian | 0x05 0x01   | 261                 |
+| [30-31]         | MPU-6000/9250 temperature converted value, unsigned, little endian | 0x05 0x01   | 261                 |
 
 Note: this _A_ page format is compatible with ones of _SuperSylphide_ and _TinyFeather_.
 
@@ -51,6 +51,8 @@ Note2: RMX-RAW and RXM-SFRB are only supported when NEO-6T or NEO-6P GPS receive
 ## _M_ page
 The _M_ page's format is defined as:
 
+(ver.1)
+
 | **Byte offset** | **Description** | **Example** | **Converted value** |
 |:----------------|:----------------|:------------|:--------------------|
 | 0               | 'M', header of _M_ page | 0x4D        | 'M'                 |
@@ -61,6 +63,19 @@ The _M_ page's format is defined as:
 | [(8+6 _N_)–(9+6 _N_)] | MAG3110 X-axis magnetic sensor converted value (0 ≤ _N_ ≤ 3), signed, big endian | 0x12 0x34   | 4660                |
 | [(10+6 _N_)–(11+6 _N_)] | MAG3110 Y-axis magnetic sensor converted value (0 ≤ _N_ ≤ 3), signed, big endian | 0x12 0x34   | 4660                |
 | [(12+6 _N_)–(13+6 _N_)] | MAG3110 Z-axis magnetic sensor converted value (0 ≤ _N_ ≤ 3), signed, big endian | 0x12 0x34   | 4660                |
+
+(ver.2)
+
+| **Byte offset** | **Description** | **Example** | **Converted value** |
+|:----------------|:----------------|:------------|:--------------------|
+| 0               | 'M', header of _M_ page | 0x4D        | 'M'                 |
+| 1               | (Reserved)      | 0x00        |                     |
+| 2               | (Reserved)      | 0x00        |                     |
+| 3               | Least significant byte of internal count, unsigned | 0xC8        | 200                 |
+| [4-7]           | GPS time of week, milliseconds when the following _N_ equals to 3, unsigned, little endian | 0xD0 0x1B 0x00 0x00 | 7120                |
+| [(8+6 _N_)–(9+6 _N_)] | MPU-9250 X-axis magnetic sensor converted value (0 ≤ _N_ ≤ 3), signed, little endian | 0x34 0x12   | 4660                |
+| [(10+6 _N_)–(11+6 _N_)] | MPU-9250 Y-axis magnetic sensor converted value (0 ≤ _N_ ≤ 3), signed, little endian | 0x34 0x12   | 4660                |
+| [(12+6 _N_)–(13+6 _N_)] | MPU-9250 Z-axis magnetic sensor converted value (0 ≤ _N_ ≤ 3), signed, little endian | 0x34 0x12   | 4660                |
 
 Note: this _M_ page format is **_NOT_** compatible with ones of _SuperSylphide_ and _TinyFeather_.
 
