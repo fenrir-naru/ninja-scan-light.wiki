@@ -23,11 +23,11 @@ _ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log
 # 現在の進捗
   * 2015/3/27 Google Codeが閉鎖される予定とのことで、githubへの引っ越しをしました。
   * 2015/1/10 _ちょっとすごいロガー2_ (別名 _NinjaScan-Light2_ 、 _NinjaScan-Light_ ver.2)をリリースしました。_ちょっとすごいロガー2_ は、これまでの _ちょっとすごいロガー_ のMPU-6000とMAG3110の組み合わせを、MPU-9250単体に置き換えたものです。_ちょっとすごいロガー2_ の使い方は完全に _ちょっとすごいロガー_ と同じです。
-  * 2014/8/26 弟分の[[もうちょっとすごいロガー|NinjaScanSlim]]が非公式ですが [@ina111](http://ina111.github.io/NinjaScan_GUI/index_ja.html)から買えるようになりました。
+  * 2014/8/26 ~~弟分の[[もうちょっとすごいロガー|NinjaScanSlim]]が非公式ですが [@ina111](http://ina111.github.io/NinjaScan_GUI/index_ja.html)から買えるようになりました。~~ (2015/7/3)現在販売休止中?
   * 2014/4/29 [Raspberry Pi用ツール](https://drive.google.com/?usp=folder&authuser=0#folders/0ByrAl6X3Khv2MldDeXVFdTZaTGs)を追加しました。
   * 2014/4/19 ちょっとすごいロガーの弟分である、[[もうちょっとすごいロガー|NinjaScanSlim]]を公開しました。
   * 2014/4/3 ちょっとすごいロガーを無線と組み合わせて使えるようにしました。下の大まかな使い方の8番目を見てみてください。
-  * 2014/3/26 ちょっとすごいロガーが非公式ですが [@ina111](http://www.ina111.org/ninjascan-light)から買えるようになりました。
+  * 2014/3/26 ~~ちょっとすごいロガーが非公式ですが [@ina111](http://www.ina111.org/ninjascan-light)から買えるようになりました。~~ (2015/7/3)現在販売休止中?
   * 2014/3/7 [github](https://github.com/fenrir-naru/ninja-scan-light)でも公開をはじめました。githubのmasterブランチのHEADは ~~r135に対応します~~ 自動更新で最新版に対応します。
   * 2014/3/3 [upverter](https://upverter.com/fenrir-naru/f4fda479aaf5f178/ninja-scan-light/)というサービスで回路図やレイアウトを見れるようにしてみました。
   * 2013/11/1 完成しました!
