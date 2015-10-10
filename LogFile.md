@@ -25,7 +25,7 @@ The _G_ page's format is defined as:
 | **Byte offset** | **Description** | **Example** | **Converted value** |
 |:----------------|:----------------|:------------|:--------------------|
 | 0               | 'G', header of _G_ page | 0x47        | 'G'                 |
-| [1-31]          | GPS receiver message following [u-blox 6 UBX protocol(PDF)](http://www.u-blox.com/images/downloads/Product_Docs/u-blox6_ReceiverDescriptionProtocolSpec_%28GPS.G6-SW-10018%29.pdf). |             |                     |
+| [1-31]          | GPS receiver message following [u-blox 6 UBX protocol(PDF)](https://www2.u-blox.com/images/downloads/Product_Docs/u-blox6_ReceiverDescriptionProtocolSpec_%28GPS.G6-SW-10018%29.pdf). |             |                     |
 
 The following UBX messages are recorded.
 
