@@ -15,7 +15,7 @@ _ちょっとすごいロガー_ は、以下の部品によって構成され�
   1. Li-Ion電池の充電機能を備えたLinear Technology社製パワー管理ICの [LTC3550](http://www.linear.com/product/LTC3550)、
   1. MicroSDHC、およびFAT32をサポートするMicroSDソケット
 
-_ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log.dat`というファイルに保管します。そのファイルの内容はLogFileのページを参照してください。
+_ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log.dat`というファイルに保管します。そのファイルの内容は[[LogFile]]のページを参照してください。
 
 
 

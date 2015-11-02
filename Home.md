@@ -15,7 +15,7 @@ It consists of
   1. Power management including Li-Ion battery charger, Linear Technology [LTC3550](http://www.linear.com/product/LTC3550), and
   1. MicroSD supporting SDHC/FAT32.
 
-_NinjaScan-Light_ records motion data obtained with the above sensors into a log file named `log.dat`, whose format is defined in LogFile.
+_NinjaScan-Light_ records motion data obtained with the above sensors into a log file named `log.dat`, whose format is defined in [[LogFile]].
 
 
 
