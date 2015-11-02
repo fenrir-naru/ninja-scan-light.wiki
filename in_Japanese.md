@@ -6,28 +6,28 @@
 
 _ちょっとすごいロガー_ (_NinjaScan-Light_) はとても小さい (1.0 x 1.4 インチ、おおよそ 26 x 36 mm) の動き計測を主としたロガーです。3軸加速度、3軸角速度、3軸地磁気、位置、速度、気圧、気温を記録することができます。
 
-_ちょっとすごいロガー_ は
-  1. USB接続機能を備えた Silicon Laboratories [C8051F381マイコン](http://www.silabs.com/products/mcu/usb/pages/c8051f38x.aspx)、
-  1. u-blox社製 [NEO-6シリーズGPS受信機](http://www.u-blox.com/en/gps-modules/pvt-modules/previous-generations/neo-6-family.html)、
-  1. 6自由度(3軸加速度、3軸角速度)の慣性センサのInvensense社製 [MPU-6000](http://invensense.com/jp/mems/gyro/mpu6000.html) (ver.1)、またはInvensense社製 [MPU-9250](http://invensense.com/jp/mems/gyro/mpu9250.html) (ver.2)、
-  1. 3軸の地磁気センサのFreescale社製[MAG3110](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MAG3110)、またはInvensense社製 [MPU-9250](http://invensense.com/jp/mems/gyro/mpu9250.html) (ver.2)、
-  1. 大気圧および温度センサのMeasurement specialties社製[MS5611](http://www.meas-spec.com/product/t_product.aspx?id=8503)、
+_ちょっとすごいロガー_ は、以下の部品によって構成されています。
+  1. USB接続機能を備えた Silicon Laboratories [C8051F381マイコン](http://www.silabs.com/products/mcu/usb/pages/c8051f38x.aspx)
+  1. u-blox社製 [NEO-6シリーズGPS受信機](http://www.u-blox.com/en/gps-modules/pvt-modules/previous-generations/neo-6-family.html)
+  1. 6自由度(3軸加速度、3軸角速度)の慣性センサのInvensense社製 [MPU-6000](http://invensense.com/jp/mems/gyro/mpu6000.html) (ver.1)、またはInvensense社製 [MPU-9250](http://invensense.com/jp/mems/gyro/mpu9250.html) (ver.2)
+  1. 3軸の地磁気センサのFreescale社製[MAG3110](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MAG3110)、またはInvensense社製 [MPU-9250](http://invensense.com/jp/mems/gyro/mpu9250.html) (ver.2)
+  1. 大気圧および温度センサのMeasurement specialties社製[MS5611](http://www.meas-spec.com/product/t_product.aspx?id=8503)
   1. Li-Ion電池の充電機能を備えたLinear Technology社製パワー管理ICの [LTC3550](http://www.linear.com/product/LTC3550)、
-  1. MicroSDHC、およびFAT32をサポートするMicroSDソケット、
-によって構成されています。
+  1. MicroSDHC、およびFAT32をサポートするMicroSDソケット
 
 _ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log.dat`というファイルに保管します。そのファイルの内容はLogFileのページを参照してください。
 
 
 
 # 現在の進捗
+  * 2015/10/30 ちょっとすごいロガーが非公式ですが [スイッチサイエンス](https://www.switch-science.com/catalog/2364/)から買えるようになりました。
   * 2015/3/27 Google Codeが閉鎖される予定とのことで、githubへの引っ越しをしました。
   * 2015/1/10 _ちょっとすごいロガー2_ (別名 _NinjaScan-Light2_ 、 _NinjaScan-Light_ ver.2)をリリースしました。_ちょっとすごいロガー2_ は、これまでの _ちょっとすごいロガー_ のMPU-6000とMAG3110の組み合わせを、MPU-9250単体に置き換えたものです。_ちょっとすごいロガー2_ の使い方は完全に _ちょっとすごいロガー_ と同じです。
-  * 2014/8/26 ~~弟分の[[もうちょっとすごいロガー|NinjaScanSlim]]が非公式ですが [@ina111](http://ina111.github.io/NinjaScan_GUI/index_ja.html)から買えるようになりました。~~ (2015/7/3)現在販売休止中?
+  * 2014/8/26 ~~弟分の[[もうちょっとすごいロガー|NinjaScanSlim]]が非公式ですが [@ina111](http://ina111.github.io/NinjaScan_GUI/index_ja.html)から買えるようになりました。~~ (2015/7/3)販売休止
   * 2014/4/29 [Raspberry Pi用ツール](https://drive.google.com/?usp=folder&authuser=0#folders/0ByrAl6X3Khv2MldDeXVFdTZaTGs)を追加しました。
   * 2014/4/19 ちょっとすごいロガーの弟分である、[[もうちょっとすごいロガー|NinjaScanSlim]]を公開しました。
   * 2014/4/3 ちょっとすごいロガーを無線と組み合わせて使えるようにしました。下の大まかな使い方の8番目を見てみてください。
-  * 2014/3/26 ~~ちょっとすごいロガーが非公式ですが [@ina111](http://www.ina111.org/ninjascan-light)から買えるようになりました。~~ (2015/7/3)現在販売休止中?
+  * 2014/3/26 ~~ちょっとすごいロガーが非公式ですが [@ina111](http://www.ina111.org/ninjascan-light)から買えるようになりました。~~ (2015/7/3)販売休止
   * 2014/3/7 [github](https://github.com/fenrir-naru/ninja-scan-light)でも公開をはじめました。githubのmasterブランチのHEADは ~~r135に対応します~~ 自動更新で最新版に対応します。
   * 2014/3/3 [upverter](https://upverter.com/fenrir-naru/f4fda479aaf5f178/ninja-scan-light/)というサービスで回路図やレイアウトを見れるようにしてみました。
   * 2013/11/1 完成しました!
