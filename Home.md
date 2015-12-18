@@ -20,14 +20,15 @@ _NinjaScan-Light_ records motion data obtained with the above sensors into a log
 
 
 # Current status
+  * 18/Dec/2015 You can buy _NinjaScan-Light_ from [Switch science](https://international.switch-science.com/), [kit](https://international.switch-science.com/catalog/2364/) and [stand-alone](https://international.switch-science.com/catalog/2550/) versions (unofficial distribution).
   * 27/Mar/2015 Project home has been moved to github due to shutdowning of google code. 
   * 10/Jan/2015 _NinjaScan-Light2_ (_NinjaScan-Light_ ver.2) has been released. _NinjaScan-Light2_ is changed with a MPU-9250 inertial and magnetic combination sensor instead of MPU-6000 and MAG3110 of original _NinjaScan-Light_ (ver.1). _NinjaScan-Light2_ usage is completely the same as _NinjaScan-Light_.
-  * 26/Aug/2014 ~~Unofficial distribution of _[[NinjaScan-Slim|NinjaScanSlim]]_ started by [@ina111](http://ina111.github.io/NinjaScan_GUI/).~~ (3/Jul/2015 update) currently suspended?
+  * 26/Aug/2014 ~~Unofficial distribution of _[[NinjaScan-Slim|NinjaScanSlim]]_ started by [@ina111](http://ina111.github.io/NinjaScan_GUI/).~~ (18/Dec/2015 update) currently suspended.
   * 20/Jul/2014 Add [a cute icon](http://ninja-scan-light.googlecode.com/svn/trunk/icon.png) drawn by @otokasey.
   * 29/Apr/2014 Release [tools for Raspberry Pi](https://drive.google.com/?usp=folder&authuser=0#folders/0ByrAl6X3Khv2MldDeXVFdTZaTGs).
   * 19/Apr/2014 Add _NinjaScan-Slim_, a little brother. Please see [[NinjaScanSlim|NinjaScanSlim]].
   * 03/Apr/2014 Add telemetry generator. Please see No.8 of [the below user guide](http://code.google.com/p/ninja-scan-light/#Ultra_quick_user_guide).
-  * 26/Mar/2014 ~~You can buy _NinjaScan-Light_ from [@ina111](http://www.ina111.org/ninjascan-light) (unofficial distribution).~~ (3/Jul/2015 update) currently suspended?
+  * 26/Mar/2014 ~~You can buy _NinjaScan-Light_ from [@ina111](http://www.ina111.org/ninjascan-light) (unofficial distribution).~~ (18/Dec/2015 update) currently suspended.
   * 07/Mar/2014 Also published in [github](https://github.com/fenrir-naru/ninja-scan-light). The HEAD of the master branch in github ~~corresponds to r135 (on Google Code)~~ is automatically updated to the latest.
   * 03/Mar/2014 Schematics and board layout are also published in [upverter](https://upverter.com/fenrir-naru/f4fda479aaf5f178/ninja-scan-light/).
   * 01/Nov/2013 Everything is completed.
