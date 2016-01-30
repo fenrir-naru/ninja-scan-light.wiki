@@ -17,7 +17,9 @@ The _A_ page's format is defined as:
 | [24-29]         | (Unused)        | 0x00 0x00 0x00 | 0                   |
 | [30-31]         | MPU-6000/9250 temperature converted value, unsigned, little endian | 0x05 0x01   | 261                 |
 
-Note: this _A_ page format is compatible with ones of _SuperSylphide_ and _TinyFeather_.
+Note1: If you want physical quantity, that is, acceleration and angular speed, please read "register map and descriptions" of MPU-6000/9250.
+
+Note2: this _A_ page format is compatible with ones of _SuperSylphide_ and _TinyFeather_.
 
 ## _G_ page
 The _G_ page's format is defined as:
