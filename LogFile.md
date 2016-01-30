@@ -17,7 +17,7 @@ The _A_ page's format is defined as:
 | [24-29]         | (Unused)        | 0x00 0x00 0x00 | 0                   |
 | [30-31]         | MPU-6000/9250 temperature converted value, unsigned, little endian | 0x05 0x01   | 261                 |
 
-Note1: If you want physical quantity, that is, acceleration and angular speed, please read "register map and descriptions" of MPU-6000/9250.
+Note1: If you want physical quantity, that is, acceleration and angular speed, please read "register map and descriptions" of MPU-6000/9250. The default full scales of accelerometer and gyroscope are 8 [G] and 2000 [deg/s], respectively (see [mpu6000.c](https://github.com/fenrir-naru/ninja-scan-light/blob/master/firmware/mpu6000.c#L186) or [mpu9250.c](https://github.com/fenrir-naru/ninja-scan-light/blob/master/firmware/mpu9250.c#L233)).
 
 Note2: this _A_ page format is compatible with ones of _SuperSylphide_ and _TinyFeather_.
 
