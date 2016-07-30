@@ -41,7 +41,7 @@ _ちょっとすごいロガー_ は上に挙げたデータをMicroSD上の`log
   1. MicroSD(HC)リーダーがない場合も大丈夫です。MicroSD(HC)を _ちょっとすごいロガー_ に挿入したまま _ちょっとすごいロガー_ をUSBケーブル(データ通信も行うもの)でPCと繋いでみてください。 _ちょっとすごいロガー_ がディスクとして認識され、MicroSD(HC)の中の`log.dat`が読み込めます。
   1. Li-Ionバッテリの充電器をわざわざ用意する必要はありません。Li-Ionバッテリを _ちょっとすごいロガー_につないだまま、USBケーブルからも _ちょっとすごいロガー_ に給電することでLi-Ionバッテリが充電されます。バッテリが完全に充電されるとLED2が消えます。
   1. _ちょっとすごいロガー_ をPCのセンサユニットとして使うこともできます。MicroSD(HC)を挿入しないで _ちょっとすごいロガー_をPCとUSBケーブル(データ通信もできるもの)で接続してみてください _ちょっとすごいロガー_ が[ドライバファイル(inf)](https://raw.githubusercontent.com/fenrir-naru/ninja-scan-light/master/firmware/inf/NinjaScanLight_CDC.inf)を使うことでシリアルポートとして認識されます。そこには[[USBSerialDumpFormat|USBSerialDumpFormat]]で定義されたセンサデータがリアルタイムでPCに送られます。
-  1. _ちょっとすごいロガー_ をXBeeなどの無線でモニタすることもできます。テレメトリ用のデータがCON3の9番ピンに引き出されたMCUのUART1 TXから送信されています。送信されるデータは[[USBSerialDumpFormat|USBSerialDumpFormat]]のフォーマットに準じ、その内容は間引きされたA, P, Mページ、およびNAV-SOLのみで構成されたGページです。UART1のスペックは 9600 bps, 8-bit, no parity, 1 stop bitであり、信号のH/Lレベルは 3.3V / 0Vです。CON3の2番ピン、および4番ピンは、9番ピンに引き出されたUART1 TXと組み合わせて使うことができるGNDです。 CON3の3番ピンは無線のVCC(+3.3V)として使うことができます。
+  1. _ちょっとすごいロガー_ をXBeeなどの無線でモニタすることもできます。テレメトリ用のデータがCON3の9番ピンに引き出されたMCUのUART1 TXから送信されています。送信されるデータは[[USBSerialDumpFormat|USBSerialDumpFormat]]のフォーマットに準じ、その内容は間引きされたA, P, Mページ、およびNAV-SOLのみで構成されたGページです。UART1のスペックは 9600 bps(変更可, [ファームウェア 1.0 参考](https://github.com/fenrir-naru/ninja-scan-light/releases/tag/v1.0%2BFirmware))), 8-bit, no parity, 1 stop bitであり、信号のH/Lレベルは 3.3V / 0Vです。CON3の2番ピン、および4番ピンは、9番ピンに引き出されたUART1 TXと組み合わせて使うことができるGNDです。 CON3の3番ピンは無線のVCC(+3.3V)として使うことができます。
 
 [[動作モード|OperationModes]]も参考にしてみてください。
 
