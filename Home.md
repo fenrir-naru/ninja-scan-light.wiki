@@ -79,7 +79,7 @@ This project provides two tools to analyze `log.dat` logged with _NinjaScan-Ligh
 
 (17/Jun/2015 Update: Additional tool [_INS\_GPS_](https://github.com/fenrir-naru/ninja-scan-light/blob/master/tool/INS_GPS.cpp) is currently experimental. For expert, quick guide is in [INS\_GPS.cpp](https://github.com/fenrir-naru/ninja-scan-light/blob/master/tool/INS_GPS.cpp#L38). Part of _INS\_GPS_ code is published under [GPL ver.3](http://www.gnu.org/licenses/).)
 
-The binaries for Windows is [here](https://dl.bintray.com/fenrir-naru/github/:windows.master.zip). How to use is seeing below.
+The binaries for Windows is [here](https://dl.bintray.com/fenrir-naru/github/windows.master.zip). How to use is seeing below.
 
 ```
 # Generate A page information CSV from log.dat to the console
@@ -96,4 +96,4 @@ The binaries for Windows is [here](https://dl.bintray.com/fenrir-naru/github/:wi
 
 The last example is useful for combination use with software null-modems such as [com0com](http://sourceforge.net/projects/com0com/).
 
-The binaries for [RaspberryPi](http://www.raspberrypi.org/) is [here](https://dl.bintray.com/fenrir-naru/github/:raspi.master.tar.gz). Its usage is almost same as the Windows one; the differences are 1) extensions are .out, not .exe, 2) /dev/ttyACM0 instead of COMx, and 3) require sudo execution when the source is /dev/ttyACM0.
+The binaries for [RaspberryPi](http://www.raspberrypi.org/) is [here](https://dl.bintray.com/fenrir-naru/github/raspi.master.tar.gz). Its usage is almost same as the Windows one; the differences are 1) extensions are .out, not .exe, 2) /dev/ttyACM0 instead of COMx, and 3) require sudo execution when the source is /dev/ttyACM0.
