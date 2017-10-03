@@ -29,14 +29,14 @@ The following electronics components are required to build your own board (Ver.2
 | LED2     | Orange    | 1608        | 1            |
 | LED3     | Green     | 1608        | 1            |
 | LED4     | Blue      | 1608        | 1            |
-| R1 (on Google Code), R2 (on Google Code), R14 (on Google Code), R16 (on Google Code) | 1K        | 1005        | 4            |
-| R3 (on Google Code), R4 (on Google Code), R17 (on Google Code) | 2K        | 1005        | 3            |
-| R5 (on Google Code) | 1.24K     | 1005        | 1            |
-| R6 (on Google Code) | 680K      | 1005        | 1            |
-| R7 (on Google Code) | 150K      | 1005        | 1            |
-| R8 (on Google Code) | 10        | 1005        | 1            |
-| R9 (on Google Code), R10 (on Google Code), R11 (on Google Code), R15 (on Google Code), R18 (on Google Code) | 10K       | 1005        | 5            |
-| R12 (on Google Code), R13 (on Google Code) | 470       | 1005        | 2            |
+| R1, R2, R14, R16 | 1K        | 1005        | 4            |
+| R3, R4, R17 | 2K        | 1005        | 3            |
+| R5 | 1.24K     | 1005        | 1            |
+| R6 | 680K      | 1005        | 1            |
+| R7 | 150K      | 1005        | 1            |
+| R8 | 10        | 1005        | 1            |
+| R9, R10, R11, R15, R18 | 10K       | 1005        | 5            |
+| R12, R13 | 470       | 1005        | 2            |
 | SW1      | [B3U-1000P](http://www.digikey.com/product-detail/en/B3U-1000P/SW1020CT-ND/1534357) |             | 1            |
 | U1       | [DM3AT-SF-PEJM5](http://www.digikey.jp/product-detail/ja/DM3AT-SF-PEJM5/HR1964CT-ND/2533566) |             | 1            |
 | U2 or U5 _(Note A, see below)_ | HRS [H.FL](http://www.digikey.jp/product-detail/ja/H.FL-R-SMT%2801%29/H9147-ND/211564) or [U.FL](http://www.digikey.jp/product-detail/ja/U.FL-R-SMT-1%2810%29/H11891CT-ND/2504612) |             | 1            |
@@ -77,14 +77,14 @@ The following electronics components are required to build your own board (Ver.1
 | LED2     | Orange    | 1608        | 1            |
 | LED3     | Green     | 1608        | 1            |
 | LED4     | Blue      | 1608        | 1            |
-| R1 (on Google Code), R2 (on Google Code), R14 (on Google Code) | 1K        | 1005        | 3            |
-| R3 (on Google Code), R4 (on Google Code) | 2K        | 1005        | 2            |
-| R5 (on Google Code) | 1.24K     | 1005        | 1            |
-| R6 (on Google Code) | 680K      | 1005        | 1            |
-| R7 (on Google Code) | 150K      | 1005        | 1            |
-| R8 (on Google Code) | 10        | 1005        | 1            |
-| R9 (on Google Code), R10 (on Google Code), R11 (on Google Code), R15 (on Google Code), R16 (on Google Code) | 10K       | 1005        | 5            |
-| R12 (on Google Code), R13 (on Google Code) | 470       | 1005        | 2            |
+| R1, R2, R14 | 1K        | 1005        | 3            |
+| R3, R4 | 2K        | 1005        | 2            |
+| R5 | 1.24K     | 1005        | 1            |
+| R6 | 680K      | 1005        | 1            |
+| R7 | 150K      | 1005        | 1            |
+| R8 | 10        | 1005        | 1            |
+| R9, R10, R11, R15, R16 | 10K       | 1005        | 5            |
+| R12, R13 | 470       | 1005        | 2            |
 | SW1      | [B3U-1000P](http://www.digikey.com/product-detail/en/B3U-1000P/SW1020CT-ND/1534357) |             | 1            |
 | U1       | [DM3AT-SF-PEJM5](http://www.digikey.jp/product-detail/ja/DM3AT-SF-PEJM5/HR1964CT-ND/2533566) |             | 1            |
 | U2 or U5 _(Note A, see below)_ | HRS [H.FL](http://www.digikey.jp/product-detail/ja/H.FL-R-SMT%2801%29/H9147-ND/211564) or [U.FL](http://www.digikey.jp/product-detail/ja/U.FL-R-SMT-1%2810%29/H11891CT-ND/2504612) |             | 1            |

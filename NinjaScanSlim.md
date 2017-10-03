@@ -53,18 +53,18 @@ Photo of _NinjaScan-Slim_ Rev.B (latest) with LiPo battery.
 | LED2     | Orange    | 1608        | 1            |
 | LED3     | Green     | 1608        | 1            |
 | LED4     | Blue      | 1608        | 1            |
-| R1 (on Google Code), R2 (on Google Code), R13 (on Google Code) | 1K        | 1005        | 3            |
-| R3 (on Google Code) | 470K      | 1005        | 1            |
-| R4 (on Google Code) _(Note A, see below)_, R9 (on Google Code), R10 (on Google Code) | 2K        | 1005        | 3            |
-| R5 (on Google Code) | 150K      | 1005        | 1            |
-| R6 (on Google Code) | 10K       | 1005        | 1            |
-| R7 (on Google Code), R8 (on Google Code) | (No-pop)  | 1005        | 0            |
-| R11 (on Google Code), R12 (on Google Code) | 470       | 1005        | 2            |
+| R1, R2, R13 | 1K        | 1005        | 3            |
+| R3 | 470K      | 1005        | 1            |
+| R4 _(Note A, see below)_, R9, R10 | 2K        | 1005        | 3            |
+| R5 | 150K      | 1005        | 1            |
+| R6 | 10K       | 1005        | 1            |
+| R7, R8 | (No-pop)  | 1005        | 0            |
+| R11, R12 | 470       | 1005        | 2            |
 | U1       | [ST1W008S4BR1500](http://www.digikey.jp/product-detail/ja/ST1W008S4BR1500/670-2345-1-ND/2044305) |             | 1            |
 | U2       | u-blox [MAX-7Q](http://www.aliexpress.com/w/wholesale-max%25252d7q.html?SearchText=max-7q&CatId=0&shipCountry=jp&SortType=price_asc&filterCat=4099,515,523&groupsort=1) |             | 1            |
 | U3       | (No-pop)  |             | 0            |
 | U4 _(Note B, see below)_ | [MS5611-01BA03](http://www.meas-spec.com/product/t_product.aspx?id=8503) | LGA8        | 1            |
 
 
-  * _Note A_: LTC4080, the power management IC, has a function of over-charging protection. Its maximum time of continuous charging operation is approximately 4.5 hr. Thus, R4 (on Google Code), which regulates charging current, value will be configured based on capacity of battery to be used and [LTC4080](http://www.linear.com/product/LTC4080) datasheet description.
+  * _Note A_: LTC4080, the power management IC, has a function of over-charging protection. Its maximum time of continuous charging operation is approximately 4.5 hr. Thus, R4, which regulates charging current, value will be configured based on capacity of battery to be used and [LTC4080](http://www.linear.com/product/LTC4080) datasheet description.
   * _Note B_: If possible, [MS5611-01BA01](http://www.aliexpress.com/wholesale?SearchText=MS5611-01BA01), a previous version of MS5611-01BA03 and currently deprecated for new design, is recommended, because MS5611-01BA01 is easier to solder.
