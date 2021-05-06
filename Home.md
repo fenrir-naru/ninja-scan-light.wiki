@@ -73,14 +73,13 @@ Connect a _NinjaScan-Light_ board and a PC via [USB debug adapter (UDA)](http://
 # Tools
 <a href='https://travis-ci.org/fenrir-naru/ninja-scan-light'><img src='https://travis-ci.org/fenrir-naru/ninja-scan-light.svg?branch=master' /></a>
 [![Build status](https://ci.appveyor.com/api/projects/status/6r6koh5rophe6yns?svg=true)](https://ci.appveyor.com/project/fenrir-naru/ninja-scan-light)
-[![Download](https://api.bintray.com/packages/fenrir-naru/github/ninja-scan-light/images/download.svg) ](https://bintray.com/fenrir-naru/github/ninja-scan-light/_latestVersion#files)
 
 This project provides two tools to analyze `log.dat` logged with _NinjaScan-Light_. One is _log\_CSV_, which parses log file and generate a CSV format text file, and the other is _log2ubx_, which also parses log file and divide GPS part into a UBX format binary file. 
 [The tool code](https://github.com/fenrir-naru/ninja-scan-light/tree/master/tool) is also published under [New BSD License](http://opensource.org/licenses/BSD-3-Clause).
 
 (17/Jun/2015 Update: Additional tool [_INS\_GPS_](https://github.com/fenrir-naru/ninja-scan-light/blob/master/tool/INS_GPS.cpp) is currently experimental. For expert, quick guide is in [INS\_GPS.cpp](https://github.com/fenrir-naru/ninja-scan-light/blob/master/tool/INS_GPS.cpp#L38). Part of _INS\_GPS_ code is published under [GPL ver.3](http://www.gnu.org/licenses/).)
 
-The binaries for Windows is [windows.master.zip](https://bintray.com/fenrir-naru/github/ninja-scan-light/_latestVersion#files). How to use is seeing below.
+The binaries for Windows is windows.master.zip in [archives](https://fenrir-naru.github.io/archives/). How to use is seeing below.
 
 ```
 # Generate A page information CSV from log.dat to the console
@@ -97,4 +96,4 @@ The binaries for Windows is [windows.master.zip](https://bintray.com/fenrir-naru
 
 The last example is useful for combination use with software null-modems such as [com0com](http://sourceforge.net/projects/com0com/).
 
-The binaries for [RaspberryPi](http://www.raspberrypi.org/) is [raspi.master.tar.gz](https://bintray.com/fenrir-naru/github/ninja-scan-light/_latestVersion#files). Its usage is almost same as the Windows one; the differences are 1) extensions are .out, not .exe, 2) /dev/ttyACM0 instead of COMx, and 3) require sudo execution when the source is /dev/ttyACM0.
+The binaries for [RaspberryPi](http://www.raspberrypi.org/) is raspi.master.tar.gz in [archives](https://fenrir-naru.github.io/archives/). Its usage is almost same as the Windows one; the differences are 1) extensions are .out, not .exe, 2) /dev/ttyACM0 instead of COMx, and 3) require sudo execution when the source is /dev/ttyACM0.
