@@ -74,7 +74,7 @@ _ちょっとすごいロガー_ によって記録された`log.dat`を解析�
 
 (17/Jun/2015 更新: 別のツールとして [_INS\_GPS_](https://github.com/fenrir-naru/ninja-scan-light/blob/master/tool/INS_GPS.cpp)がありますが、現在実験的に公開しています。上級者向けですが使い方は[INS\_GPS.cpp](https://github.com/fenrir-naru/ninja-scan-light/blob/master/tool/INS_GPS.cpp#L38)の中に書いてあります。 _INS\_GPS_ のコードの一部は [GPL ver.3](http://www.gnu.org/licenses/) で公開しています。)
 
-Windows用バイナリは[リンク先のwindows.master.zip](https://bintray.com/fenrir-naru/github/ninja-scan-light/_latestVersion#files)に置いておきます。使い方は以下の例参照。
+Windows用バイナリは[リンク先のwindows.master.zip](https://fenrir-naru.github.io/archives/)に置いておきます。使い方は以下の例参照。
 
 ```
 # Aページ情報をlog.datから標準出力にCSV形式で出力します
@@ -91,4 +91,4 @@ Windows用バイナリは[リンク先のwindows.master.zip](https://bintray.com
 
 最後の例では、ソフトウェアnull-modem(たとえば[com0com](http://sourceforge.net/projects/com0com/))と組み合わせて使用すると便利です。
 
-[RaspberryPi](http://www.raspberrypi.org/)用のバイナリは[リンク先のraspi.master.tar.gz](https://bintray.com/fenrir-naru/github/ninja-scan-light/_latestVersion#files)です。使い方はWindows版とほぼ同じですが、以下の点が異なります。1) 拡張子は.exeではなく.out、2) COMxではなく/dev/ttyACM0、3) /dev/ttyACM0を引数に伴うときはsudoでの実行が必要です。
+[RaspberryPi](http://www.raspberrypi.org/)用のバイナリは[リンク先のraspi.master.tar.gz](https://fenrir-naru.github.io/archives/)です。使い方はWindows版とほぼ同じですが、以下の点が異なります。1) 拡張子は.exeではなく.out、2) COMxではなく/dev/ttyACM0、3) /dev/ttyACM0を引数に伴うときはsudoでの実行が必要です。
